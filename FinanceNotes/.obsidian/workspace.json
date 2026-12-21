@@ -47,15 +47,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Finance/CFA Foundations/Course 1/Module 2/L2 Investment Firm Staff and Leadership.canvas",
+                "file": "Finance/CFA Foundations/Course 1/Module 4/L4 Fintech Applications.canvas",
                 "viewState": {
-                  "x": 1024.1573770164,
-                  "y": -160.26184497539757,
-                  "zoom": -1.3070833513754905
+                  "x": 1464.2190058470608,
+                  "y": 834.7450915890432,
+                  "zoom": -1.4964789417623325
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "L2 Investment Firm Staff and Leadership"
+              "title": "L4 Fintech Applications"
             }
           },
           {
@@ -189,7 +189,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 381.1590042114258
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "469457552843cc63",
@@ -305,19 +306,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "04c1e11b9c2cd388",
+  "active": "98211f157963b133",
   "lastOpenFiles": [
-    "Finance/CFA Foundations/Course 1/Module 3",
-    "Finance/CFA Foundations/Course 1/Module 2/L1 Structure of Investment Firms.canvas",
+    "Finance/CFA Foundations/Course 1/Module 4/L3 Introduction to Fintech.canvas",
+    "Finance/CFA Foundations/Course 1/Module 4/L4 Fintech Applications.canvas",
+    "Finance/CFA Foundations/Course 1/Module 4/L2 Financial Planning Services.canvas",
+    "Finance/CFA Foundations/Course 1/Module 4/L1 Needs Served by the Investment Industry.canvas",
+    "Finance/CFA Foundations/Course 5/Module 1/Types & Characteristics of Investors.canvas",
+    "Finance/CFA Foundations/Course 1/Module 3/L3 Trading Services.canvas",
+    "Finance/CFA Foundations/Course 1/Module 3/L2 Investment Information Services.canvas",
+    "Finance/CFA Foundations/Course 1/Module 3/L1 Investment Management Services.canvas",
     "Finance/CFA Foundations/Course 1/Module 2/L3 Financial Institutions.canvas",
     "Finance/CFA Foundations/Course 1/Module 2/L2 Investment Firm Staff and Leadership.canvas",
-    "Finance/CFA Foundations/Course 4/Accounting/Income Statement.canvas",
-    "Finance/CFA Foundations/Course 4/Accounting/Links Between Financial Statements.canvas",
-    "Finance/CFA Foundations/Course 4/Accounting/Financial Statement Analysis.canvas",
-    "Finance/CFA Foundations/Course 4/Accounting/Cash Flow Statement.canvas",
-    "Finance/CFA Foundations/Course 4/Accounting/Balance Sheet.canvas",
-    "Finance/CFA Foundations/Course 1/Module 1/L2 How Economies benefit from the existence of the Investment Industry.canvas",
-    "Finance/CFA Foundations/Course 1/Module 1/L4 Investment Industry Participants.canvas",
+    "Finance/CFA Foundations/Course 5/Module 4/L4 Risk Adjusted Returns.canvas",
+    "Finance/CFA Foundations/Course 1/Module 4",
+    "Attachments/Pasted image 20261129142927.png",
+    "Finance/CFA Foundations/Course 1/Module 3",
     "Attachments/Pasted image 20261120132506.png",
     "Attachments/Pasted image 20261120132451.png",
     "Finance/CFA Foundations/Course 1/Module 2",
@@ -328,7 +332,6 @@
     "Attachments/Pasted image 20261119095946.png",
     "Attachments/Pasted image 20261119095905.png",
     "Attachments/Pasted image 20261118131904.png",
-    "Attachments/Pasted image 20261118131831.png",
     "Finance/CFA Foundations/Course 1/Module 1",
     "Finance/CFA Foundations/Course 1",
     "Finance/CFA Foundations/Course 5/Module 4",
@@ -336,9 +339,7 @@
     "Maths",
     "Finance/CFA Foundations/Course 5/Module 2",
     "Finance/CFA Foundations/Course 5/Module 1",
-    "Finance/CFA Foundations/Course 5",
     "Computing/Producer-consumer pattern.md",
-    "Computing/AI/Prompt Engineering",
     "Computing/Architecture/Untitled.md",
     "CFA Foundations/Course 4/Untitled.md",
     "Anaplan/Untitled.md",

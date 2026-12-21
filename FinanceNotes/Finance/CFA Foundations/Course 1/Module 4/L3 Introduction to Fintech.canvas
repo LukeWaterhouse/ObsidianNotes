@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"fa9470bddd4edb39","x":-260,"y":-160,"width":460,"height":200,"type":"text","text":"## Fintech\n\nTechnology driven innovation transforming the delivery, processing and management of financial services.\n"},
+		{"id":"781256219444f8b1","x":200,"y":-720,"width":640,"height":400,"type":"text","text":"## Ethical & Regulatory Challenges\n\n**AI & Data Bias**: Historical training data can perpetuate unfair credit or insurance decisions.\n\n**Privacy & Security**: Mass data collection increases risk of cyberattacks, data breaches and surveillance.\n\n**Black Box AI**: Complex algorithms lack transparency, making decisions hard to explain or audit.\n\n**Regulatory Arbitrage & System Risk**: Innovation outpaces regulation, creating compliance gaps and network vulnerabilities."},
+		{"id":"b1579de005929e3f","x":-760,"y":-880,"width":730,"height":520,"type":"text","text":"## Five Key Areas of Fintech\n\n**Big Data & Data Analytics**: Processing vast volumes of high speed diverse structured and unstructured datasets to gain market insights, spot investment patterns, assess risks and improve decision making.\n\n**AI and ML**: Computer systems that perform tasks requiring human intelligence such as pattern recognition, natural language processing and automated decision making.\n\n**Automated Wealth Management/Robo-Advisors**: Online platforms that provide automated, algorithm-driven financial planning and portfolio management based on digital questionnaires, offering low cost access to retail clients with minimal human intervention.\n\n**Algorithmic Trading**: Rule based automated trade execution maximising speed while cutting costs and market impact.\n\n**DLT & Blockchain**: Decentralised immutable digital ledgers enabling peer to peer transactions, smart contracts (self-executing agreements) and asset tokenisation.\n\n\n\n\n"},
+		{"id":"ac209ac714bfb898","x":-160,"y":200,"width":555,"height":280,"type":"text","text":"## Industry\n\n**Democratisation**: Reduces fees, giving retail clients access to high-net-worth services.\n\n**Operational Efficiency**: Automates data entry, compliance, execution and settlement to lower unit costs.\n\n**Alternative Data**: Enables analysis of non-traditional data (satellite imagery, web scraping, social sentiment)."}
+	],
+	"edges":[
+		{"id":"ff856ab23254beda","fromNode":"fa9470bddd4edb39","fromSide":"top","toNode":"b1579de005929e3f","toSide":"bottom"},
+		{"id":"dfdfa9fdf8482cbf","fromNode":"fa9470bddd4edb39","fromSide":"top","toNode":"781256219444f8b1","toSide":"bottom"},
+		{"id":"b1ec62ebe386f29b","fromNode":"fa9470bddd4edb39","fromSide":"bottom","toNode":"ac209ac714bfb898","toSide":"top"}
+	]
+}
