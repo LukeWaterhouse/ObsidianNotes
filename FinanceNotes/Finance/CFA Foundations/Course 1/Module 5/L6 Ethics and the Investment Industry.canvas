@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"4cfd92310db4daf1","x":-480,"y":-640,"width":720,"height":776,"type":"text","text":"## Ethics and the Investment Industry\n\n**Definition of Ethics**: A personal moral philosophy or set of moral principles governing individual or group conduct, influenced by upbringing, social, cultural, economic and legal environments.\n\n**Needs for Ethics Beyond Rules**: Laws and regulations cannot cover every contingency or completely prevent fraud and market abuse. Ethics and rules exist in a two-way feedback loop; ethical principles guide the creation of rules, while rules help individuals evaluate and form ethical standards.\n\n**Financial Market Integrity**: Defined as maintaining financial markets that are fair and transparent while providing proper investor protection.\n\n**Sources of Ethical Guidance**:\n\n* **Professional Standards** (Codes of Ethics): Established by professional associations to guide industry conduct.\n* **Regulations**: Mandatory rules setting conduct standards that carry the force of the law.\n* **Corporate Policies & Procedures**: Internal rules put in place by employers to promote desired behaviours.\n\n**Building a Culture of Integrity**\n\n1. Set ambitious written standards.\n2. Provide adequate, ongoing training on ethical and professional standards\n3. Assess the integrity of individuals and groups encountered.\n4. Take action whenever integrity and ethical standards are breached.\n\n**Ethical Dilemmas**: Situations in which personal values, business interests or governing rules conflict, requiring a well developed framework to navigate.\n\n"},
+		{"id":"8d9f68425ddfc384","x":400,"y":-640,"width":517,"height":176,"type":"file","file":"Attachments/Pasted image 20261221165853.png"}
+	],
+	"edges":[
+		{"id":"da98b0efa7bf9de3","fromNode":"4cfd92310db4daf1","fromSide":"right","toNode":"8d9f68425ddfc384","toSide":"left"}
+	]
+}

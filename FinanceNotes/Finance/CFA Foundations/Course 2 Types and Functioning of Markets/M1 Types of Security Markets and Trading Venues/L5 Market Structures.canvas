@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"197c27fd631be4f9","x":-220,"y":-180,"width":260,"height":60,"type":"text","text":"## Market Structures\n\n\n "},
+		{"id":"9c1b0981ead41c02","x":360,"y":-560,"width":560,"height":320,"type":"text","text":"## Quote Driven Markets (Dealer/OTC Markets)\n\n**Mechanism**: Investors trade directly with dealers at the bid and ask prices quoted by those dealers.\n\n**Alternative Names**: Also known as dealer markets, price-driven markets or over the counter (OTC) markets.\n\n**Typical Assets**: Serves as the primary market structure for almost all **bonds**, **currencies** and **spot commodities**.\n\n"},
+		{"id":"e1913ee73a586414","x":-960,"y":-560,"width":520,"height":320,"type":"text","text":"## Brokered Markets\n\n**Mechanism**: **Brokers** **actively** contact and **organise** **trades** directly among their **clients**.\n\n**Rationale**: Used for **illiquid** or **infrequently** **traded** assets where dealers are **unwilling** to **hold** **inventory**.\n\n**Typical Assets**: Commonly utilised for **real estate**, **art** transactions, very large blocks of securities."},
+		{"id":"a10971923a54b8d3","x":300,"y":-40,"width":680,"height":640,"type":"text","text":"## Order Driven Markets\n\n**Mechanism**: Automated trading systems and algorithms match buy orders directly with sell orders based on standardised order matching rules.\n\n**Counterparty Risk & Settlement**: Because orders are automatically matched between complete strangers these markets rely on clearing and settlement systems to guarantee that all parties fulfil their contract obligations.\n\n**Typical Assets**: Used for most public shares/equities, futures contracts and standardised options traded on stock exchanges and alternative trading venues.\n\n![[Pasted image 20261223113446.png]]"}
+	],
+	"edges":[
+		{"id":"a43293323568b4a9","fromNode":"197c27fd631be4f9","fromSide":"right","toNode":"9c1b0981ead41c02","toSide":"left"},
+		{"id":"3984fdc5bc70b0b8","fromNode":"197c27fd631be4f9","fromSide":"bottom","toNode":"a10971923a54b8d3","toSide":"left"},
+		{"id":"a95dc5c10a4253e8","fromNode":"197c27fd631be4f9","fromSide":"left","toNode":"e1913ee73a586414","toSide":"right"}
+	]
+}

@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"5b6404112976e803","x":-80,"y":-320,"width":880,"height":760,"type":"text","text":"## How Professions Build Trust & Fulfil Obligations\n\n#### Normalising Practitioner Behaviour\n\nProfessional bodies establish Codes of Ethics and Standards of Conduct that outline expected behaviours and elevate ethical standards across the industry.\n\nPractitioner developed standards complement government regulations by detailing specific daily practices beyond high-level regulatory principles.\n\nEarning public trust grants a profession greater flexibility and autonomy from regulatory interference to manage its own affairs.\n\n#### Client-First Focus (Fiduciary Duty)\n\nProfessionals are obligated to place the interests of clients and the integrity of the profession ahead of their personal or employer interests.\n\nAt a minimum, professionals must act in the best interests of clients, exercising a reasonable level of care, skill and diligence.\n\n#### Self-Regulation & Monitoring\n\nProfessional bodies hold members accountable by monitoring conduct and enforcing sanctions in instances of misconduct to protect industry integrity.\n\n#### Collegiality & Respect\n\nProfessionals must maintain a respectful and collegial relationship with peers, respecting the rights dignity and autonomy of both coworkers and competitors."},
+		{"id":"5061193aa8d69c58","x":-800,"y":-320,"width":560,"height":320,"type":"text","text":"## Establishing Credibility & Trust\n\n\n**Primary Goal**: For any profession to be deemed credible, its fundamental goal must be to build and maintain trust among clients, market participants and society.\n\n**Stakeholder Impact**: The decisions and actions of investment professionals directly or indirectly affect clients, prospective clients, employers and coworkers."}
+	],
+	"edges":[
+		{"id":"139a1e5c00934936","fromNode":"5b6404112976e803","fromSide":"left","toNode":"5061193aa8d69c58","toSide":"right"}
+	]
+}

@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"9bc5cb2db0f7315c","x":-1440,"y":0,"width":520,"height":360,"type":"text","text":"## Definition & Authority of Regulations\n\nRegulations are rules that set standards for conduct and carry the force of the law.\n\n**Enforcement**: government bodies or entities authorised by government bodies.\n\n**Relationship with Ethics**: regulations differ from ethical principles and professional standards, as violations of laws and regulations carry more severe penalties. Regulations reinforce ethical principles and professional standards by attaching a direct cost to unethical conduct.\n\n\n\n"},
+		{"id":"aff8a907791ea626","x":-1440,"y":440,"width":400,"height":269,"type":"file","file":"Attachments/Pasted image 20261221124521.png"},
+		{"id":"030d974372504b2a","x":-840,"y":40,"width":640,"height":431,"type":"text","text":"## Why Regulation is Critical\n\n**Protecting Investors and Consumers**: Without regulation consumers could be sold unsuitable financial products, lose their life savings or suffer harm from firms misusing client assets.\n\n**Preventing Systemic Failure**: Financial services and products are heavily regulated because industry failure or disruption can trigger a systemic chain reaction where collapse of one financial institution cascades across other firms and causes severe economic damage.\n\n**Deterring Undesirable Behaviour**: Regulations serve as essential tools to prevent identify and punish bad behaviour whilst driving positive industry change."}
+	],
+	"edges":[
+		{"id":"ab0040af511bbfe2","fromNode":"9bc5cb2db0f7315c","fromSide":"right","toNode":"030d974372504b2a","toSide":"left"}
+	]
+}

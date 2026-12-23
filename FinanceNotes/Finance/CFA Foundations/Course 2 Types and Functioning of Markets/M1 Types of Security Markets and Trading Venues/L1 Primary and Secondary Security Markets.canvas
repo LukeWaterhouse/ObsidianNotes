@@ -1,0 +1,6 @@
+{
+	"nodes":[
+		{"id":"af3063ce9abc13cf","x":-280,"y":-280,"width":760,"height":440,"type":"text","text":"## Primary and Secondary Security Markets\n\n#### Primary Markets\n\nMarkets in which issuers (typically companies and governments) sell new securities directly to investors in exchange for cash to raise capital for operations and projects.\n\nInvestment bankers often assist issuers in pricing and selling their securities.\n\n#### Secondary Markets\n\nMarkets in which investors trade existing securities (e.g. shares and bonds) and contracts among themselves. Provides liquidity enabling investors to trade securities quickly without involving the original issuer.\n\nBrokers and dealers assist facilitating trades between investors, issuer receives no new capital from secondary market trades.\n\n"}
+	],
+	"edges":[]
+}
