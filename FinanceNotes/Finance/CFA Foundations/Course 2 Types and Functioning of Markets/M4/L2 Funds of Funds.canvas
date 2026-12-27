@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"8fbc9ac4ceadcd6b","x":-220,"y":-200,"width":520,"height":320,"type":"text","text":"## Definition & Core Purpose\n\nA fund of fund (**FOF**) is an investment vehicle that invests in other funds typically mutual funds, hedge funds and private equity funds - rather than individual stocks or bonds.\n\nAllows smaller investors to access restricted asset classes like private equity, hedge funds etc indirectly without needing to meet the regulatory thresholds.\n\nFOF managers may seek to select top performing fund managers. FOF can achieve much diversification."},
+		{"id":"cdf39788683865f0","x":-760,"y":-440,"width":440,"height":200,"type":"text","text":"## Fees\n\n**First Layer** (Direct fees) to the FOF manager.\n\n**Second Layer** (Underlying Fees): Indirect management and performance fees paid to managers of the underlying funds "},
+		{"id":"aaf65865dc875afc","x":-920,"y":-10,"width":570,"height":260,"type":"text","text":"## Funds of Hedge Funds & Key Operational Challenges.\n\n**Valuation & Liquidity Risks**: Because underlying hedge funds or private equity funds often hold illiquid assets, FOFs are particularly difficult to value, are not exchange traded making secondary liquidation difficult."}
+	],
+	"edges":[
+		{"id":"beeb68d2ee3cf1e0","fromNode":"8fbc9ac4ceadcd6b","fromSide":"left","toNode":"cdf39788683865f0","toSide":"right"},
+		{"id":"49f7bb03cb689a28","fromNode":"8fbc9ac4ceadcd6b","fromSide":"left","toNode":"aaf65865dc875afc","toSide":"right"}
+	]
+}
