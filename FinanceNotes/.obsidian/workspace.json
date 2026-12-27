@@ -47,15 +47,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L4 Transaction Costs.canvas",
+                "file": "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M3/L1 Direct and Indirect Finance.canvas",
                 "viewState": {
-                  "x": 0,
-                  "y": -187.8298562389815,
-                  "zoom": 0
+                  "x": -113.902261928341,
+                  "y": 156.04733735019528,
+                  "zoom": -1.3661926748262025
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "L4 Transaction Costs"
+              "title": "L1 Direct and Indirect Finance"
             }
           },
           {
@@ -189,8 +189,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 327.8482131958008,
-    "collapsed": true
+    "width": 327.8482131958008
   },
   "right": {
     "id": "469457552843cc63",
@@ -306,30 +305,31 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "98211f157963b133",
+  "active": "a25ed605d3b9b299",
   "lastOpenFiles": [
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L3 Clearing and Settlement.canvas",
+    "Attachments/Pasted image 20261224144704.png",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L5 What is DeFi.canvas",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M3/L1 Direct and Indirect Finance.canvas",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M3",
+    "Attachments/Pasted image 20261223205322.png",
+    "Attachments/Pasted image 20261223203951.png",
+    "Attachments/Pasted image 20261223183559.png",
+    "Attachments/Pasted image 20261223180737.png",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L4 Transaction Costs.canvas",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L2 Orders.canvas",
+    "Attachments/Pasted image 20261223180519.png",
+    "Attachments/Pasted image 20261223180353.png",
+    "Attachments/Pasted image 20261223180236.png",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L3 Clearing and Settlement.canvas",
     "Attachments/Pasted image 20261223164715.png",
     "Attachments/Pasted image 20261223161653.png",
     "Attachments/Pasted image 20261223161554.png",
-    "Attachments/Pasted image 20261223161349.png",
-    "Attachments/Pasted image 20261223161341.png",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L2 Orders.canvas",
-    "Attachments/Pasted image 20261223154259.png",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L1 Positions.canvas",
-    "Attachments/Pasted image 20261223122256.png",
-    "Attachments/Pasted image 20261223121938.png",
-    "Attachments/Pasted image 20261223121935.png",
-    "Attachments/Pasted image 20261223121134.png",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/Untitled.canvas",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L5 Market Structures.canvas",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L4 Trading Venues.canvas",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L3 Primary Market Transactions.canvas",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L2 The Role of Issers.canvas",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L1 Primary and Secondary Security Markets.canvas",
-    "Finance/CFA Foundations/Course 1/Module 5/L9 Benefits of Ethical Conduct and Consequences of Unethical Conduct.canvas",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets",
     "Finance/CFA Foundations/Course 1/Module 5",
@@ -338,7 +338,6 @@
     "Finance/CFA Foundations/Course 1/Module 2",
     "Finance/CFA Foundations/Course 1/Module 1",
     "Finance/CFA Foundations/Course 1",
-    "Finance/CFA Foundations/Course 5/Module 4",
     "Computing/Producer-consumer pattern.md",
     "Computing/Architecture/Untitled.md",
     "CFA Foundations/Course 4/Untitled.md",
