@@ -1,6 +1,11 @@
 {
 	"nodes":[
-		{"id":"17e64360a74e818f","x":-180,"y":-200,"width":440,"height":340,"type":"text","text":""}
+		{"id":"17e64360a74e818f","type":"text","text":"## Fixed Rate Bonds\n\nA bond with a finite life ending on maturity date offering fixed coupon rate and a par value that does not change (payed at maturity).\n\n#### Risks\n\nIf interest rates increase issuer benefits as locked into lower interest costs and investor is disadvantaged as locked into lower payments and vice versa.\n\n\n\n","x":-180,"y":-200,"width":540,"height":320},
+		{"id":"20957768484d285f","x":520,"y":280,"width":480,"height":240,"type":"text","text":"## Floating Rate Bonds\n\nA bond with a finite life that offers a coupon rate that changes periodically "},
+		{"id":"99096f6bf8cda2a2","x":90,"y":340,"width":230,"height":60,"type":"text","text":"## Types of Bonds"}
 	],
-	"edges":[]
+	"edges":[
+		{"id":"9eead771c72478b0","fromNode":"99096f6bf8cda2a2","fromSide":"top","toNode":"17e64360a74e818f","toSide":"bottom"},
+		{"id":"09fb43df3053db93","fromNode":"99096f6bf8cda2a2","fromSide":"right","toNode":"20957768484d285f","toSide":"left"}
+	]
 }
