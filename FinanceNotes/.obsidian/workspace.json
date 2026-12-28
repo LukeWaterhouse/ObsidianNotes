@@ -8,23 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "5d43b6e59226dbfd",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Finance/CFA Foundations/Course 3/M1/L3 Net Present Value.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": -1.3387345331757214
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "L3 Net Present Value"
-            }
-          },
-          {
             "id": "2a2c601fad7d19d9",
             "type": "leaf",
             "state": {
@@ -42,54 +25,20 @@
             }
           },
           {
-            "id": "98211f157963b133",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Finance/CFA Foundations/Course 3/M2/L3 Valuation of Common Shares.canvas",
-                "viewState": {
-                  "x": 517.0236543282074,
-                  "y": 245.37512297339632,
-                  "zoom": -1.4812283591056694
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "L3 Valuation of Common Shares"
-            }
-          },
-          {
-            "id": "50c2ccac835484b5",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Finance/CFA Foundations/Course 3/M3/L3 Types of Bonds.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": -0.4707341358114332
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "L3 Types of Bonds"
-            }
-          },
-          {
             "id": "625ff50eb18ae632",
             "type": "leaf",
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Finance/CFA Foundations/Course 1/Module 2/L2 Investment Firm Staff and Leadership.canvas",
+                "file": "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L1 Primary and Secondary Security Markets.canvas",
                 "viewState": {
-                  "x": 479.7591677381728,
-                  "y": 5.330686572486371,
-                  "zoom": -1.2770061397151693
+                  "x": 19.34096444151276,
+                  "y": -10.152701647309318,
+                  "zoom": -1.1697280776310541
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "L2 Investment Firm Staff and Leadership"
+              "title": "L1 Primary and Secondary Security Markets"
             }
           },
           {
@@ -110,23 +59,6 @@
             }
           },
           {
-            "id": "793ac680122f0533",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Finance/CFA Foundations/Course 3/M1/L8 Correlation.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": -1.3695987299059975
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "L8 Correlation"
-            }
-          },
-          {
             "id": "6d6e31c8f85893ab",
             "type": "leaf",
             "state": {
@@ -144,7 +76,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -206,8 +138,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 327.8482131958008,
-    "collapsed": true
+    "width": 327.8482131958008
   },
   "right": {
     "id": "469457552843cc63",
@@ -323,11 +254,29 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "50c2ccac835484b5",
+  "active": "04c1e11b9c2cd388",
   "lastOpenFiles": [
-    "Finance/CFA Foundations/Course 3/M3/L2 Seniority Ranking.canvas",
-    "Finance/CFA Foundations/Course 3/M3/L3 Types of Bonds.canvas",
-    "Finance/CFA Foundations/Course 3/M3/L1 Introduction to Debt Securities.canvas",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L1 Primary and Secondary Security Markets.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Macro Economics/Monetary and Fiscal Policy.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Macro Economics/Macro Economics.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Macro Economics/Inflation.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Micro Economics/Profit and Costs of Production.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Micro Economics/Micro Economics.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Micro Economics/Market Environment.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Economics of international trade/International Trade Economics.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Accounting/Links Between Financial Statements.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Accounting/Income Statement.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Accounting/Financial Statement Analysis.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Micro Economics",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Macro Economics",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Economics of international trade",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Accounting",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Governance and Enterprise Risk",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M2 Investment Management & Portfolio Construction",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M1 Client Overview & Needs",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs",
     "Attachments/Pasted image 20261228165621.png",
     "Attachments/Pasted image 20261228165023.png",
     "Attachments/Pasted image 20261228165010.png",
@@ -335,27 +284,9 @@
     "Attachments/Pasted image 20261228164128.png",
     "Attachments/Pasted image 20261228163650.png",
     "Attachments/Pasted image 20261228163633.png",
-    "Finance/CFA Foundations/Course 3/M2/L5 Corporate Actions.canvas",
-    "Finance/CFA Foundations/Course 3/M3",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L3 Primary Market Transactions.canvas",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L2 The Role of Issers.canvas",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L1 Primary and Secondary Security Markets.canvas",
-    "Finance/CFA Foundations/Course 3/M2/L4 Risks of Investing in Equity.canvas",
-    "Finance/CFA Foundations/Course 3/M2/L2 Introduction to Equity Securities.canvas",
-    "Finance/CFA Foundations/Course 3/M2/L3 Valuation of Common Shares.canvas",
     "Attachments/Pasted image 20261228152014.png",
     "Attachments/Pasted image 20261228150646.png",
-    "Finance/CFA Foundations/Course 4/Accounting/Balance Sheet.canvas",
     "Attachments/Pasted image 20261228142140.png",
-    "Finance/CFA Foundations/Course 3/M2",
-    "Finance/CFA Foundations/Course 3/M1",
-    "Finance/CFA Foundations/Course 3",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M4",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M3",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets",
-    "Finance/CFA Foundations/Course 1/Module 5",
     "Computing/Producer-consumer pattern.md",
     "Computing/Architecture/Untitled.md",
     "CFA Foundations/Course 4/Untitled.md",
