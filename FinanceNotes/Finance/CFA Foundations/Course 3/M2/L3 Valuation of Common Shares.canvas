@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"d73c54e200dcfe2e","type":"text","text":"## Valuation of Common Shares\n\nAnalysts **combine** **approaches** to determine an estimated **intrinsic** value **compared** against the **market** **price** to **classify** a stock as undervalued, overvalued or fairly valued.","x":-200,"y":-180,"width":380,"height":200},
+		{"id":"3d68d1c444292070","type":"text","text":"## Discounted Cash Flow Approach\n\nEstimates share value as the present value of all expected future cash flows (dividends and resale) discounted at an appropriate rate reflecting risk.\n\nExample:m For expected dividends of 8p, 8.5p and 9p over 3 years, a year 3 target price of 150p and 8% discount rate.\n\n![[Pasted image 20261228141954.png]]\n\n[[L3 Net Present Value.canvas]] you can use NPV which would be that minus current market price.\n\n![[Pasted image 20261228142052.png]]\n\nso positive would be undervalued.","x":-880,"y":-740,"width":520,"height":620},
+		{"id":"16a08646a241db0a","type":"file","file":"Attachments/Pasted image 20261228142140.png","x":-1040,"y":20,"width":624,"height":220},
+		{"id":"8a38d60c4cc06952","type":"text","text":"## Asset-Based Valuation Approach\n\nEstimates common share value by calculating the firms Net Asset Value [[Balance Sheet.canvas].\n\nImplicitly assumes the firm liquidates all assets and settles liabilities leaving the residual proceeds for shareholders.","x":320,"y":20,"width":520,"height":280},
+		{"id":"4171ecf7fb92324a","type":"text","text":"## Relative Valuation Approach\n\nEstimates share value by applying a price multiple - such as Price to Earnings (P/E) ratio or revenue per share - derived from comparable publicly traded peer companies or industry averages.\n\nAssumes companies with similar risk and return profiles should command similar price multiples.\n\n**Example**: An airline generating £2 Earnings per share (EPS) in an industry averaging a 9.0 P/E multiple (on average the share price is 9x greater than annual earnings) has an estimated share value of £18 (9x2).\n\nCan be distorted by sentiment swings.. average P/E multiple.\n","x":320,"y":-620,"width":520,"height":440}
+	],
+	"edges":[
+		{"id":"9455f28741e0a4b6","fromNode":"d73c54e200dcfe2e","fromSide":"left","toNode":"3d68d1c444292070","toSide":"right"},
+		{"id":"78223a8b6d172b0d","fromNode":"3d68d1c444292070","fromSide":"bottom","toNode":"16a08646a241db0a","toSide":"top"},
+		{"id":"a1abd407c89f3127","fromNode":"d73c54e200dcfe2e","fromSide":"right","toNode":"4171ecf7fb92324a","toSide":"left"},
+		{"id":"71a013f113ae7947","fromNode":"d73c54e200dcfe2e","fromSide":"right","toNode":"8a38d60c4cc06952","toSide":"left"}
+	]
+}

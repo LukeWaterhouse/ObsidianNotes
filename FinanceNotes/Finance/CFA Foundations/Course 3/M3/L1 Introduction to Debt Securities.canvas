@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"546392ced5717b76","type":"text","text":"## Debt Securities\n\nIn financial markets, debt securities, bonds and fixed income securities are used synonymously.\n\nBond indenture: Legal contract of the bond describing key terms; cash flows, obligations etc.\n\nIf issuer failed to make payments issuer is in default and bondholders have legal recourse.\n","x":-200,"y":-220,"width":460,"height":300},
+		{"id":"9622085299fdea82","type":"file","file":"Attachments/Pasted image 20261228163650.png","x":-1165,"y":-314,"width":400,"height":188},
+		{"id":"f70cd1bd0c078d0d","type":"file","file":"Attachments/Pasted image 20261228163633.png","x":0,"y":315,"width":400,"height":106},
+		{"id":"b1b00afacedacab4","type":"file","file":"Attachments/Pasted image 20261228164128.png","x":-600,"y":218,"width":399,"height":194},
+		{"id":"7ec38480703c6602","type":"file","file":"Attachments/Pasted image 20261228164720.png","x":525,"y":80,"width":703,"height":195},
+		{"id":"8ddf726dfdef4a74","type":"text","text":"## Primary Features\n\n**Par Value (Face Value)**: The principal sum that the issuer promises to repay to the bondholder on the maturity date.\n\n**Coupon Rate**: The stated annual interest rate owned on the bond.\n\n![[Pasted image 20261228165023.png]]\n\n**Maturity Date**: Specific date when the loan contract ends and the issuer must repay the par value.","x":525,"y":-380,"width":555,"height":320},
+		{"id":"f4666f13b1e60d0c","type":"text","text":"## Key Issuers\n\n**Corporate Bonds**: Debt securities issued by private or public companies.\n\n**Sovereign Bonds**: Debt securities issued by central governments.\n\n**Municipal Bonds**: Debt securities issued by local or regional government bodies.","x":-725,"y":-600,"width":525,"height":280}
+	],
+	"edges":[
+		{"id":"6f2be7c205cb4553","fromNode":"546392ced5717b76","fromSide":"left","toNode":"f4666f13b1e60d0c","toSide":"bottom"},
+		{"id":"f60f758b25761b08","fromNode":"f4666f13b1e60d0c","fromSide":"left","toNode":"9622085299fdea82","toSide":"top"},
+		{"id":"8fb0ac49605741b8","fromNode":"546392ced5717b76","fromSide":"bottom","toNode":"f70cd1bd0c078d0d","toSide":"top"},
+		{"id":"f94da83861213535","fromNode":"546392ced5717b76","fromSide":"bottom","toNode":"b1b00afacedacab4","toSide":"right"},
+		{"id":"c6c49c7905d95298","fromNode":"546392ced5717b76","fromSide":"right","toNode":"7ec38480703c6602","toSide":"left"},
+		{"id":"75ff71a119241bf7","fromNode":"546392ced5717b76","fromSide":"right","toNode":"8ddf726dfdef4a74","toSide":"left"}
+	]
+}

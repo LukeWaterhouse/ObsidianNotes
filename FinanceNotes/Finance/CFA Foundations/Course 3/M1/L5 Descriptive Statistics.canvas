@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"f9f51fe9a7e58bc3","type":"text","text":"## Measures of Central Tendency\n\n#### Arithmetic Mean\n\nCalculated by dividing the sum of all observations by total number of items. Highly sensitive to outliers which can pull the mean away from the true center.\n\n![[Pasted image 20261228112355.png|645]]\n\n![[Pasted image 20261228112547.png|429]]\n\n\n#### Geometric Mean\n\nRepresents the average compounded return per period assuming compounding.\n\n$$R_G = \\left[(1+R_1)(1+R_2)\\cdots(1+R_n)\\right]^{\\frac{1}{n}} - 1$$\n\nHere R₁ to Rₙ are the returns in each period (as decimals) and n is the number of periods.\n\n![[Pasted image 20261228113001.png|453]]\n\n\n![[Pasted image 20261228113207.png]]\n\n\nThe geometric mean annual return is 6.1%. One dollar invested for ten years and earning 6.1% per year would accumulate to about $1.80\n\n#### Median \n\nThe middle value of ranked dataset. Is more insensitive to outliers.\n\n#### Mode \n\nMost frequently occurring value in a data set, more suited to categorised or group data.","x":-1040,"y":-720,"width":1328,"height":1440},
+		{"id":"9637e2ba7b8886cd","type":"file","file":"Attachments/Pasted image 20261228111916.png","x":-1598,"y":1039,"width":717,"height":644},
+		{"id":"0061fdc5eb177959","type":"file","file":"Attachments/Pasted image 20261228111908.png","x":-240,"y":1200,"width":720,"height":644}
+	],
+	"edges":[
+		{"id":"1c571950366dfced","fromNode":"f9f51fe9a7e58bc3","fromSide":"bottom","toNode":"9637e2ba7b8886cd","toSide":"top"},
+		{"id":"204732f7b38b3d87","fromNode":"f9f51fe9a7e58bc3","fromSide":"bottom","toNode":"0061fdc5eb177959","toSide":"top"}
+	]
+}

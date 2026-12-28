@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"828a8d4109cf8c8a","type":"text","text":"## Time Value of Money\n\nThe financial principle that the timing of a cash flow directly affects its value. Delaying cash flows creates opportunity cost and risks.\n\nBorrowers receive money (principal) from lenders and pay it back with interest that compensates them for the opportunity cost and risk.\n\nOpportunity cost is measured as the value of the best alternative forgone.","x":-400,"y":160,"width":600,"height":280},
+		{"id":"8198a9921d8c1075","type":"text","text":"## Simple Interest vs Compound Interest\n\n**Simple Interest**: Interest calculated strictly on the original principal per period.\n\n![[Pasted image 20261228094719.png]]\n\n**Compound Interest**: Interest calculated on both the original principal and all previously accrued/reinvested interest.\n\n![[Pasted image 20261228094734.png]]","x":-1200,"y":-160,"width":640,"height":400},
+		{"id":"346f1d8408e17877","type":"file","file":"Attachments/Pasted image 20261228093038.png","x":-1760,"y":-160,"width":400,"height":289},
+		{"id":"1581cbf0fe8959b7","type":"file","file":"Attachments/Pasted image 20261228092914.png","x":-1760,"y":280,"width":400,"height":273},
+		{"id":"d6ae1e8fa2b709ac","type":"file","file":"Attachments/Pasted image 20261228092829.png","x":-600,"y":705,"width":400,"height":327},
+		{"id":"88e4db63fe3a5b5f","type":"file","file":"Attachments/Pasted image 20261228093023.png","x":-1160,"y":400,"width":330,"height":399},
+		{"id":"2cd786916e45fc6e","type":"file","file":"Attachments/Pasted image 20261228092819.png","x":-100,"y":745,"width":400,"height":287},
+		{"id":"cbe01bf2ab496e7c","type":"text","text":"## APR vs EAR\n\n**Annual Percentage Rate (APR)**: The quoted yearly cost of borrowing or return on lending expressed as a simple interest rate without compounding.\n\n**Effective Annual Rate (EAR)**: The true annualised return or cost of borrowing when interest compounds more than once a year (monthly, quarterly or semiannually).\n\n**Compounding Impact**: Whenever compounding occurs more frequently than once a year, the EAR is strictly greater than the APR (EAR > APR).","x":360,"y":-120,"width":580,"height":360}
+	],
+	"edges":[
+		{"id":"cd945adc1f3d5ef5","fromNode":"828a8d4109cf8c8a","fromSide":"bottom","toNode":"d6ae1e8fa2b709ac","toSide":"top"},
+		{"id":"5f2e09d89c87189e","fromNode":"828a8d4109cf8c8a","fromSide":"bottom","toNode":"2cd786916e45fc6e","toSide":"top"},
+		{"id":"b361381e7a640da2","fromNode":"828a8d4109cf8c8a","fromSide":"left","toNode":"8198a9921d8c1075","toSide":"right"},
+		{"id":"242608047c9d6b72","fromNode":"8198a9921d8c1075","fromSide":"left","toNode":"346f1d8408e17877","toSide":"right"},
+		{"id":"532bcb10dd574767","fromNode":"8198a9921d8c1075","fromSide":"left","toNode":"1581cbf0fe8959b7","toSide":"right"},
+		{"id":"ebc5ef14d39c1dcc","fromNode":"8198a9921d8c1075","fromSide":"bottom","toNode":"88e4db63fe3a5b5f","toSide":"top"},
+		{"id":"bd02574fd2dba984","fromNode":"828a8d4109cf8c8a","fromSide":"right","toNode":"cbe01bf2ab496e7c","toSide":"left"}
+	]
+}

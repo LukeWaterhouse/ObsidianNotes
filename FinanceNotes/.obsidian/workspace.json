@@ -13,15 +13,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Finance/CFA Foundations/Course 5/Module 4/L2 Measures of Return.canvas",
+                "file": "Finance/CFA Foundations/Course 3/M1/L3 Net Present Value.canvas",
                 "viewState": {
-                  "x": 14.53124962307307,
+                  "x": 0,
                   "y": 0,
-                  "zoom": 0
+                  "zoom": -1.3387345331757214
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "L2 Measures of Return"
+              "title": "L3 Net Present Value"
             }
           },
           {
@@ -47,15 +47,32 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M4/L1 Hedge Funds.canvas",
+                "file": "Finance/CFA Foundations/Course 3/M2/L3 Valuation of Common Shares.canvas",
                 "viewState": {
-                  "x": -218.5022570130618,
-                  "y": -898.302843962462,
-                  "zoom": -1.5910368330020246
+                  "x": 517.0236543282074,
+                  "y": 245.37512297339632,
+                  "zoom": -1.4812283591056694
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "L1 Hedge Funds"
+              "title": "L3 Valuation of Common Shares"
+            }
+          },
+          {
+            "id": "50c2ccac835484b5",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Finance/CFA Foundations/Course 3/M3/L3 Types of Bonds.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": -0.4707341358114332
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "L3 Types of Bonds"
             }
           },
           {
@@ -98,15 +115,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Finance/CFA Foundations/Course 5/Module 2/Market Inefficiencies.canvas",
+                "file": "Finance/CFA Foundations/Course 3/M1/L8 Correlation.canvas",
                 "viewState": {
-                  "x": -309.5084263673703,
-                  "y": -139.35228298908459,
-                  "zoom": -1.1419752790202118
+                  "x": 0,
+                  "y": 0,
+                  "zoom": -1.3695987299059975
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Market Inefficiencies"
+              "title": "L8 Correlation"
             }
           },
           {
@@ -127,7 +144,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -161,7 +178,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "fundamental value",
+                "query": "pre-em",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -306,39 +323,39 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "98211f157963b133",
+  "active": "50c2ccac835484b5",
   "lastOpenFiles": [
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M4/L2 Funds of Funds.canvas",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M4/L3 Managed Accounts.canvas",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M4/L1 Hedge Funds.canvas",
-    "Attachments/Pasted image 20261227183516.png",
-    "Attachments/Pasted image 20261227154732.png",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M3/L4 Index Funds.canvas",
+    "Finance/CFA Foundations/Course 3/M3/L2 Seniority Ranking.canvas",
+    "Finance/CFA Foundations/Course 3/M3/L3 Types of Bonds.canvas",
+    "Finance/CFA Foundations/Course 3/M3/L1 Introduction to Debt Securities.canvas",
+    "Attachments/Pasted image 20261228165621.png",
+    "Attachments/Pasted image 20261228165023.png",
+    "Attachments/Pasted image 20261228165010.png",
+    "Attachments/Pasted image 20261228164720.png",
+    "Attachments/Pasted image 20261228164128.png",
+    "Attachments/Pasted image 20261228163650.png",
+    "Attachments/Pasted image 20261228163633.png",
+    "Finance/CFA Foundations/Course 3/M2/L5 Corporate Actions.canvas",
+    "Finance/CFA Foundations/Course 3/M3",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L3 Primary Market Transactions.canvas",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L2 The Role of Issers.canvas",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L1 Primary and Secondary Security Markets.canvas",
+    "Finance/CFA Foundations/Course 3/M2/L4 Risks of Investing in Equity.canvas",
+    "Finance/CFA Foundations/Course 3/M2/L2 Introduction to Equity Securities.canvas",
+    "Finance/CFA Foundations/Course 3/M2/L3 Valuation of Common Shares.canvas",
+    "Attachments/Pasted image 20261228152014.png",
+    "Attachments/Pasted image 20261228150646.png",
+    "Finance/CFA Foundations/Course 4/Accounting/Balance Sheet.canvas",
+    "Attachments/Pasted image 20261228142140.png",
+    "Finance/CFA Foundations/Course 3/M2",
+    "Finance/CFA Foundations/Course 3/M1",
+    "Finance/CFA Foundations/Course 3",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M4",
-    "Attachments/Pasted image 20261227153246.png",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M3/L3 Security Market Indices.canvas",
-    "Attachments/Pasted image 20261227142738.png",
-    "Attachments/Pasted image 20261227140653.png",
-    "Attachments/Pasted image 20261227140426.png",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M3/L2 Pooled Investment Funds.canvas",
-    "Attachments/Pasted image 20261227133225.png",
-    "Attachments/Pasted image 20261227133201.png",
-    "Attachments/Pasted image 20261227130012.png",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M3/L1 Direct and Indirect Finance.canvas",
-    "Attachments/Pasted image 20261224144704.png",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L5 What is DeFi.canvas",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M3",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L4 Transaction Costs.canvas",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L2 Orders.canvas",
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance/L3 Clearing and Settlement.canvas",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues",
     "Finance/CFA Foundations/Course 2 Types and Functioning of Markets",
     "Finance/CFA Foundations/Course 1/Module 5",
-    "Finance/CFA Foundations/Course 1/Module 4",
-    "Finance/CFA Foundations/Course 1/Module 3",
-    "Finance/CFA Foundations/Course 1/Module 2",
-    "Finance/CFA Foundations/Course 1/Module 1",
     "Computing/Producer-consumer pattern.md",
     "Computing/Architecture/Untitled.md",
     "CFA Foundations/Course 4/Untitled.md",

@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"d4e546861d8ee756","type":"text","text":"## NPV Decision Rule\n\nWhen evaluating investments, the discount rate reflects the required rate of return given the riskiness of the project.\n\nNPV $\\ge 0$: The investment is earning at least the required discount rate, so it is acceptable/worth making.\n\nNPV < 0: The investment is earning less than the discount rate so it should not be made.\n\n","x":-840,"y":-460,"width":560,"height":280},
+		{"id":"080d0b3ef10b803b","type":"file","file":"Attachments/Pasted image 20261228104806.png","x":-664,"y":200,"width":769,"height":400},
+		{"id":"2cdff85aa4bb0da4","type":"file","file":"Attachments/Pasted image 20261228104834.png","x":200,"y":215,"width":640,"height":371},
+		{"id":"37bfc599793959be","type":"text","text":"## Net Present Value (NPV)\n\nThe present value of future cash flows minus the cost of the investment (or the present value of cash inflows minus the present value of cash outflows).\n\n![[Pasted image 20261228104343.png|458]]\n\nCan think of it as the surplus you would make above the discount rate.\n","x":-60,"y":-320,"width":520,"height":290}
+	],
+	"edges":[
+		{"id":"6a57893db260f6cf","fromNode":"37bfc599793959be","fromSide":"left","toNode":"d4e546861d8ee756","toSide":"right"},
+		{"id":"e9814b7ee9d4e28c","fromNode":"37bfc599793959be","fromSide":"bottom","toNode":"080d0b3ef10b803b","toSide":"top"},
+		{"id":"c470d244c5041728","fromNode":"080d0b3ef10b803b","fromSide":"right","toNode":"2cdff85aa4bb0da4","toSide":"left"}
+	]
+}

@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"fc636e50c3c9aa0a","type":"text","text":"## Seniority Ranking\n\n**Default**: Occurs when a bond issuer fails to make promised interest payments, par value or breached terms from bond indenture.\n\n**Maximum claim amount**: Bondholders max legal claim upon liquidation equals par value plus any missed interest payments.","x":-240,"y":-120,"width":520,"height":280},
+		{"id":"c83cf1879e0d038b","type":"file","file":"Attachments/Pasted image 20261228165621.png","x":-160,"y":240,"width":587,"height":480}
+	],
+	"edges":[
+		{"id":"9b1aa06f9bc5bdcb","fromNode":"fc636e50c3c9aa0a","fromSide":"bottom","toNode":"c83cf1879e0d038b","toSide":"top"}
+	]
+}

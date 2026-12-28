@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"0245b11c14accc42","type":"text","text":"## Investment Instruments\n\nInstruments (4 main ones) exist to bridge the gap between users of capital seeking funds for growth, spending or housing etc:\n\n* Individuals\n* Companies\n* Governments\n\nInvestors seeking returns aligned to their risk tolerance.\n\nDebt and Equity securities represent the foundational building blocks of most investment portfolios.","x":-400,"y":-440,"width":600,"height":360},
+		{"id":"e781998febba5bcf","type":"file","file":"Attachments/Pasted image 20261228131408.png","x":-100,"y":80,"width":400,"height":293},
+		{"id":"7a1b92e2582ada1b","type":"text","text":"## Four Main Investment Instruments\n\n#### Debt Securities (Bonds)\n\nRepresent contractual loans made by investors to issuing corporations or governments. Investors receive interest income for providing capital.\n\n#### Equity Securities (Stocks)\n\nRepresent residual ownership claims by corporations, investors share in companies long term growth and future profits.\n\n#### Alternative Investments\n\nAssets outside traditional publicly traded securities such as real estate, commodities, private equity and hedge funds.\n\n#### Derivatives\n\nStructure: Financial contracts whose values derive directly from the performance of an underlying asset. Used by investors to manage and hedge future risks like interest rate changes currency exchange fluctuations or commodity price shifts.","x":-1240,"y":-500,"width":720,"height":660}
+	],
+	"edges":[
+		{"id":"3a652d4ec970f7a0","fromNode":"0245b11c14accc42","fromSide":"bottom","toNode":"e781998febba5bcf","toSide":"top"},
+		{"id":"edd32dc7754ad3aa","fromNode":"0245b11c14accc42","fromSide":"left","toNode":"7a1b92e2582ada1b","toSide":"right"}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"0408c17de40f82c6","x":-320,"y":-160,"width":480,"height":280,"type":"text","text":"## Normal Distribution\n\nA normal distribution is a **symmetrical** bell **shaped** distribution of a continuous variable where the **mean**, **median** and **mode** are all **identical** and sit in the **center** of the **distribution**.\n\nA normal distribution is **completely** **described** by just two parameters: its **mean** and its **variance** (or standard deviation)."},
+		{"id":"c1452c2739abf864","x":-320,"y":240,"width":400,"height":200,"type":"text","text":"## The Empirical Rule (Standard Deviation Intervals)\n\nFor any normal distribution, fixed percentages of data fall within specific standard deviation distances from the mean\n"},
+		{"id":"20e654f275a26bfe","x":-800,"y":176,"width":400,"height":164,"type":"file","file":"Attachments/Pasted image 20261228122727.png"},
+		{"id":"224602335cc76a63","x":280,"y":-320,"width":480,"height":320,"type":"text","text":"## Shape, Probability & Parameters\n\n**Curve Geometry**: the mean determines the location of the center peak, while the standard deviation determines the height and width of the curve. Large deviation creating wide, and small narrow.\n\nThe vertical axis represents the probability of occurrence. Exactly 50% of observations lie to the left or right of mean."},
+		{"id":"8a5da1244f3ed855","x":840,"y":-20,"width":400,"height":338,"type":"file","file":"Attachments/Pasted image 20261228123057.png"},
+		{"id":"44fc8d380a28a2ee","x":-930,"y":-520,"width":530,"height":320,"type":"text","text":"## Tails & Extreme Financial Events\n\n**Tails**: Observations far away from the mean in either direction represent the tails of the distribution.\n\n**Loss Probabilities**: Assuming portfolio returns are normally distributed the probability of an extreme loss falling more than 2 SD below the mean to the left tail is 2.5%. Financial asset returns often exhibit fat tails."},
+		{"id":"74ca44dd6fa83e2f","x":-320,"y":-640,"width":480,"height":320,"type":"text","text":"## How Standard Deviation is Calculated\n\n1. Find the mean 6.3%\n2. Subtract the mean from each return to get its deviation\n3. Square each deviation so negatives don't cancel out positives\n4. Add the squares and divide by the number of returns (this is the variance).\n5. Take the square to get back to the original units."},
+		{"id":"1488a7c965758e2e","x":-40,"y":560,"width":400,"height":323,"type":"file","file":"Attachments/Pasted image 20261228123032.png"}
+	],
+	"edges":[
+		{"id":"ec893f9c427470ad","fromNode":"0408c17de40f82c6","fromSide":"right","toNode":"224602335cc76a63","toSide":"left"},
+		{"id":"0fca3420545e0e62","fromNode":"c1452c2739abf864","fromSide":"left","toNode":"20e654f275a26bfe","toSide":"right"},
+		{"id":"dfe75502afc8d914","fromNode":"0408c17de40f82c6","fromSide":"bottom","toNode":"c1452c2739abf864","toSide":"top"},
+		{"id":"2b63057c089bd76f","fromNode":"c1452c2739abf864","fromSide":"bottom","toNode":"1488a7c965758e2e","toSide":"top"},
+		{"id":"8135eba1e8c006bd","fromNode":"224602335cc76a63","fromSide":"right","toNode":"8a5da1244f3ed855","toSide":"top"},
+		{"id":"91c96a89ba42bb7a","fromNode":"0408c17de40f82c6","fromSide":"left","toNode":"44fc8d380a28a2ee","toSide":"bottom"},
+		{"id":"6e4b32e24d0b7474","fromNode":"0408c17de40f82c6","fromSide":"top","toNode":"74ca44dd6fa83e2f","toSide":"bottom"}
+	]
+}

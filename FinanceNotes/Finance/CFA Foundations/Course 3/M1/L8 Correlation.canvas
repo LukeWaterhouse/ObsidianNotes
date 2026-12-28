@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"55459ce7c34f3055","type":"text","text":"## Correlation\n\n**Definition**: Correlation is a measure of the strength and direction of a relationship between two variables.\n\n**Interdependence**: Two variables are correlated when a change in one variable is accompanied by a change in another.\n\n#### Correlation Coefficient\n\nFrom -1 to 1. 1 being perfectly positively correlated and vice versa. 0 means no correlation. Gives strength and direction. Doesn't imply causation necessarily..\n\n#### Diversification\n\nRisk Reduction: Combining assets not perfectly correlated in a portfolio reduces total risk. During financial crisis correlation for most moves to +1 so diversification benefits are reduced.","x":-240,"y":-200,"width":720,"height":520},
+		{"id":"f608989c89c128f7","type":"file","file":"Attachments/Pasted image 20261228125428.png","x":600,"y":226,"width":400,"height":189}
+	],
+	"edges":[
+		{"id":"ad5f1931789316b4","fromNode":"55459ce7c34f3055","fromSide":"right","toNode":"f608989c89c128f7","toSide":"top"}
+	]
+}

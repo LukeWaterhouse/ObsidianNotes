@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"a08adac2ac299891","type":"file","file":"Attachments/Pasted image 20261228110716.png","x":-30,"y":320,"width":780,"height":538},
+		{"id":"25fb26a12a6e40e6","type":"text","text":"## Time Value of Money Applications\n\nTime value of money principles apply to arrangements involving regular periodic payments, such as consumer loans, home mortgages and pension plan contributions.\n\nIf you pay later its better as present value of payment is lower the further in future it occurs.\n\nSee Mortgage loan below, notice how interest get lower as the interest on the principle gets lower.","x":-240,"y":-200,"width":540,"height":320}
+	],
+	"edges":[
+		{"id":"df78b8a0afa48cf7","fromNode":"25fb26a12a6e40e6","fromSide":"bottom","toNode":"a08adac2ac299891","toSide":"top"}
+	]
+}
