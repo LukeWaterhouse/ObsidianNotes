@@ -30,15 +30,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L1 Primary and Secondary Security Markets.canvas",
+                "file": "Finance/CFA Foundations/Course 3 Investment Instruments/M3 Debt Securities/L3 Types of Bonds.canvas",
                 "viewState": {
-                  "x": 19.34096444151276,
-                  "y": -10.152701647309318,
-                  "zoom": -1.1697280776310541
+                  "x": 35.509062175782404,
+                  "y": -14.699323670557789,
+                  "zoom": -1.12197290435139
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "L1 Primary and Secondary Security Markets"
+              "title": "L3 Types of Bonds"
             }
           },
           {
@@ -138,7 +138,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 327.8482131958008
+    "width": 327.8482131958008,
+    "collapsed": true
   },
   "right": {
     "id": "469457552843cc63",
@@ -254,19 +255,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "04c1e11b9c2cd388",
+  "active": "625ff50eb18ae632",
   "lastOpenFiles": [
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L1 Primary and Secondary Security Markets.canvas",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Macro Economics/Monetary and Fiscal Policy.canvas",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Macro Economics/Macro Economics.canvas",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Macro Economics/Inflation.canvas",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Micro Economics/Profit and Costs of Production.canvas",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Micro Economics/Micro Economics.canvas",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Micro Economics/Market Environment.canvas",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Economics of international trade/International Trade Economics.canvas",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Accounting/Links Between Financial Statements.canvas",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Accounting/Income Statement.canvas",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Accounting/Financial Statement Analysis.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M3 Debt Securities/L2 Seniority Ranking.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M3 Debt Securities/L1 Introduction to Debt Securities.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M5 Alternative Investments/L1 Advantages and Limitations of Alternative Investments.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M3 Debt Securities/L3 Types of Bonds.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M5 Alternative Investments/L4 Commodity Investments.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M5 Alternative Investments/L3 Real Estate Investments.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M5 Alternative Investments/L2 Private Equity Investments.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M5 Alternative Investments",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivative Contracts/L4 Swaps and Credit Default Swaps (CDS).canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivative Contracts/L3 Option Contracts.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivative Contracts/L2 Forwards and Futures Contracts.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivative Contracts/L1 Introduction to Derivatives.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivative Contracts",
     "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Micro Economics",
     "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Macro Economics",
     "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Economics of international trade",
@@ -275,8 +278,6 @@
     "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation",
     "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Governance and Enterprise Risk",
     "Finance/CFA Foundations/Course 5 Serving Client Needs/M2 Investment Management & Portfolio Construction",
-    "Finance/CFA Foundations/Course 5 Serving Client Needs/M1 Client Overview & Needs",
-    "Finance/CFA Foundations/Course 5 Serving Client Needs",
     "Attachments/Pasted image 20261228165621.png",
     "Attachments/Pasted image 20261228165023.png",
     "Attachments/Pasted image 20261228165010.png",
