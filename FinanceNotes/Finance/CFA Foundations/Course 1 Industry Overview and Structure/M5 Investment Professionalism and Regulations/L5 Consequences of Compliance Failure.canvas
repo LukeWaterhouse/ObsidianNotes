@@ -1,7 +1,7 @@
 {
 	"nodes":[
 		{"id":"6497412e65c0a2cf","type":"text","text":"## Consequences of Compliance failure\n\n#### Scope of Impact\n\nCompliance failures trigger far reaching consequences that extend beyond the offender to managers, employers, client the overall investment industry and the economy.\n\n#### Individuals & Supervisors\n\nOffending employees face civil/criminal prosecution, legal defence fees, fines, imprisonment, license revocation and lifetime industry bans. Supervisors can also face legal liability for failing to adequately oversee subordinates. Public regulatory records permanently tarnish reputations and future earning capacity.\n\n#### Employers (Firms)\n\nFirms face regulatory fines, licence revocation, mandatory business closure, costly required corrective measures (such as hiring outside consultants), heightened ongoing regulatory scrutiny, brand destruction and potential bankruptcy.\n\n#### Clients & Economy\n\nClients risk losing their life savings and future retirement income. Systemic failures destroy public trust, reduce market participation, trigger financial contagion across interconnected firms and reduce GDP.\n\n","x":-360,"y":-480,"width":880,"height":720},
-		{"id":"3f6688ab4e40fcb0","type":"file","file":"Attachments/Pasted image 20261221162929.png","x":640,"y":-120,"width":400,"height":267}
+		{"id":"3f6688ab4e40fcb0","type":"file","file":"Attachments/Pasted image 20261221162929.png","x":600,"y":-160,"width":400,"height":267}
 	],
 	"edges":[
 		{"id":"7b55ae0b9ac1b437","fromNode":"6497412e65c0a2cf","fromSide":"right","toNode":"3f6688ab4e40fcb0","toSide":"left"}

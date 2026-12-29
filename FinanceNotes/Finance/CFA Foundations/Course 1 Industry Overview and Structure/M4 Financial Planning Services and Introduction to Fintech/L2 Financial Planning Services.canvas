@@ -1,8 +1,8 @@
 {
 	"nodes":[
 		{"id":"83916ffc739e4b8f","type":"text","text":"## Financial Planning Services\n\n","x":-200,"y":-240,"width":380,"height":80},
-		{"id":"a0124eac2c53ff32","type":"text","text":"## Actuaries\n\nSpecialised professionals who use statistical models to assess long-term insurance, pension and healthcare risk factors.","x":280,"y":-430,"width":440,"height":190},
-		{"id":"67e7f785d5d4b721","type":"text","text":"## Client Assessment and Key Factors\n\nFinancial planners evaluate a clients current financial situation, goals, risk tolerance and constraints. Key factors in financial planning include:\n\n**Risk Capacity & Risk Tolerance**: Evaluating a clients willingness and ability to absorb financial losses.\n\n**Tax Considerations**: Factoring in tax efficiency to maximise net wealth accumulation.\n\n**Expense Forecasting**: Modelling future living expenses, which are heavily influenced by inflation, life expectancy and healthcare costs.\n\n","x":-840,"y":-580,"width":480,"height":380},
+		{"id":"a0124eac2c53ff32","type":"text","text":"## Actuaries\n\nSpecialised professionals who use **statistical** **models** to **assess** long-term **insurance**, pension and healthcare risk factors.","x":280,"y":-430,"width":440,"height":190},
+		{"id":"67e7f785d5d4b721","type":"text","text":"## Client Assessment and Key Factors\n\nFinancial **planners** **evaluate** a **clients** current financial **situation**, **goals**, **risk** tolerance and **constraints**. Key factors in financial planning include:\n\n**Risk Capacity & Risk Tolerance**: Evaluating a clients willingness and ability to absorb financial losses.\n\n**Tax Considerations**: Factoring in tax efficiency to maximise net wealth accumulation.\n\n**Expense Forecasting**: Modelling future living expenses, which are heavily influenced by inflation, life expectancy and healthcare costs.\n\n","x":-840,"y":-580,"width":480,"height":380},
 		{"id":"d9d303a6597b47d0","type":"text","text":"[[L3 Financial Institutions.canvas]]\n\n[[L1 Types and Characteristics of Investors.canvas]]","x":-170,"y":-80,"width":320,"height":160}
 	],
 	"edges":[
