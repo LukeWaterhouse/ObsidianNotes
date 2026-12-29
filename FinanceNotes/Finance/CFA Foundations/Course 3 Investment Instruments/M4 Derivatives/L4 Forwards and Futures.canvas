@@ -1,4 +1,15 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"a6bab3ba35fc919e","x":-402,"y":-560,"width":289,"height":50,"type":"text","text":"## Forwards & Futures"},
+		{"id":"a0cf0421528b39e2","x":-600,"y":-400,"width":685,"height":520,"type":"file","file":"Attachments/Pasted image 20261229102951.png"},
+		{"id":"2a0dd85388ad26b3","x":-1000,"y":-1160,"width":680,"height":480,"type":"text","text":"## Forward Contract\n\n**Definition**: A contractual agreement in which one party agrees to buy from the seller a specified underlying asset at a specified future date for a price established at contract initiation.\n\n**Trading Venue & Customisation**: Forwards are customised contracts tailored to the specific needs of the contracting parties and traded directly in private over the counter markets.\n\n**Cash Flow Mechanics**: No initial payment of interim cash flows occur prior to maturity.\n\n**Settlement & Liquidity**: Forwards usually settle via physical delivery of underlying asset. Because they are non standardised OTC contracts, forwards are illiquid and carry high counterparty risk.\n\n"},
+		{"id":"b52baddde127a0d1","x":-160,"y":-1160,"width":560,"height":440,"type":"text","text":"## Futures Contracts\n\n**Definition**: A standardised agreement that obligates the seller to deliver and the buyer to accept a specified underlying asset at a specified future date for a specified futures price.\n\n**Trading Venue & Standardisation**: Futures are standardised contracts with pre-set sizes, delivery terms and expiration dates that trade publicly on organised exchanges.\n\n**Liquidity & Exit**: Futures contracts are highly liquid. An investor can easily exit or close out a position prior to expiration by taking an exact opposite trading position in the same contract."},
+		{"id":"f1a4cc68c8771ee0","x":240,"y":-592,"width":638,"height":452,"type":"text","text":"## Margin Mechanics & Daily Marking to Market\n\n**Clearinghouse & CounterParty Risk**: The presence of an exchange clearinghouse an an intermediary between buyers and sellers significantly reduces counterparty risk.\n\n**Posting Margin**: Parties must deposit collateral, known as posting margin, when opening a futures position. The required initial margin is set higher for assets exhibiting greater price volatility.\n\n**Daily Marking to Market**: Futures contracts are marked to market daily, meaning profits and losses are settled in cash at the end of every business day based on the daily settlement price.\n\nIdentical Payoffs at Maturity: If a forward contract and a futures contract with identical terms are held to maturity, their final net financial outcome is identical.\n\n"}
+	],
+	"edges":[
+		{"id":"b60993b06dc1b8af","fromNode":"a6bab3ba35fc919e","fromSide":"top","toNode":"2a0dd85388ad26b3","toSide":"bottom"},
+		{"id":"2b1fe2fda6bb4d48","fromNode":"a6bab3ba35fc919e","fromSide":"bottom","toNode":"a0cf0421528b39e2","toSide":"top"},
+		{"id":"3fa5be1ac6c5408d","fromNode":"a6bab3ba35fc919e","fromSide":"top","toNode":"b52baddde127a0d1","toSide":"bottom"},
+		{"id":"0bb8551dc87109eb","fromNode":"a6bab3ba35fc919e","fromSide":"right","toNode":"f1a4cc68c8771ee0","toSide":"left"}
+	]
 }

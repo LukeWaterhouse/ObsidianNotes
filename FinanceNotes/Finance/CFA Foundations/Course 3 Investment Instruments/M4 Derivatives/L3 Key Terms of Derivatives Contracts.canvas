@@ -1,4 +1,9 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"a67392ab4601176c","x":520,"y":-440,"width":600,"height":520,"type":"text","text":"## Underlying Examples\n\n* Agricultural products (wheat, rice, soybeans, cotton, butter and milk)\n* Livestock\n* Currencies\n* Interest Rates\n* Individual shares and equity indices\n* Bond indices\n* Economic factors (inflation)\n* Natural resources (crude oil, natural gas, gold, silver, timber)\n* Weather related outcomes\n\nUnderlying must be clearly defined as quality can vary, especially important for standardised exchange traded derivatives. For example Different types of wheat (Black sea vs soft red winter)."},
+		{"id":"a10a2c2ec77eac1e","x":-280,"y":-240,"width":660,"height":480,"type":"text","text":"## Key Terms of Derivative Contracts\n\n#### Four main types\n\n* Forward contracts (forwards)\n* Futures contracts (futures)\n* Option contracts (options and warrants)\n* Swap contracts (swaps)\n\nAll derivatives specify the following:\n\n* underlying\n* size and price (exercise price)\n* expiration date\n* settlement (describes how contract satisfied at end, like physical delivery)\n"}
+	],
+	"edges":[
+		{"id":"fa54b9e8aab5d0a6","fromNode":"a10a2c2ec77eac1e","fromSide":"right","toNode":"a67392ab4601176c","toSide":"left"}
+	]
 }

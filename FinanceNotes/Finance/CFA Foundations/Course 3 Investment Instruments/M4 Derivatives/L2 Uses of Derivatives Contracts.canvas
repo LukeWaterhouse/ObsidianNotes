@@ -1,4 +1,9 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"e0e34c2a51053090","x":600,"y":-340,"width":560,"height":420,"type":"text","text":"## Primary Motivations\n\n#### Hedging\n\nAn action taken to reduce or eliminate risk caused by fluctuations of underlying. For example a wheat farmer contracts to sell 50,000 bushels of wheat for $8.50 a bushel six months in advance which locks in revenue.\n\n#### Speculation\n\nDeliberately taking on risk in anticipation of earning positive return based on expected price movements. Like a counterparty with no use for wheat buys the derivative betting that market prices will rise so they can sell above agreed rate."},
+		{"id":"9cd7651c406f371d","x":-160,"y":-240,"width":620,"height":520,"type":"text","text":"## The Underlying \n\n**Definition**: The underlying is the specific asset, event or outcome on which the value of a derivative contract depends.\n\n#### Types of Underlying\n\n**Real Assets**: Tangible commodities such as wheat, gold or livestock.\n\n**Financial Assets**: Traditional financial securities, such as individual company shares.\n\n**Market Indices**: Broad equity or debt benchmarks such as the S&P 500 Index or FTSE 100 Index.\n\n**Outcomes & Events**: Non-asset variables such as weather outcomes, corporate events (like bankruptcy)\n\nTrading derivatives typically has lower transaction costs than trading the underlying directly.\n\n"}
+	],
+	"edges":[
+		{"id":"50afdec8866baf82","fromNode":"9cd7651c406f371d","fromSide":"right","toNode":"e0e34c2a51053090","toSide":"left"}
+	]
 }

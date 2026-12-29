@@ -1,4 +1,11 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"42cecc3e35a4b9cd","type":"text","text":"## Residential vs Commercial Real Estate\n\n**Residential Real Estate**: Consists of owner occupied housing (houses, apartments) that forms the foundation of individual financial plans. Transactions are primarily conducted by owner-occupiers for personal rather than purely investment reasons, though individuals can buy residential properties to earn rental income.\n\n**Commercial Real Estate**: Defined as income generating real estate properties. The investable commercial real estate stock is heavily concentrated geographically, with roughly 30% of global investable stock in the US.","x":-320,"y":-140,"width":600,"height":340},
+		{"id":"0895bce6479fe7a9","type":"file","file":"Attachments/Pasted image 20261229135444.png","x":-440,"y":400,"width":942,"height":664},
+		{"id":"ec0d31b26ff53e05","type":"text","text":"## Commercial Real Estate Segments\n\n**Land**: Raw land is speculative, with holding costs but no rent. It gains value as permits and infrastructure are added, but can fall quickly when demand drops.\n\n**Offices**: A major segment, where tenants pay rent whether or not they use the space. Cash flows are predictable and often inflation adjusted.\n\n**Multi-family**: Buildings with multiple rental homes. Short leases make them sensitive to local supply and demand.\n\n**Retail and Industrial**: Shopping centers, plus factories, R&D space and warehouses.\n\n**Hotels and specialised**: Hotels and long stay sites, plus student and senior housing.","x":-960,"y":-140,"width":520,"height":435}
+	],
+	"edges":[
+		{"id":"33d61f173328d44f","fromNode":"42cecc3e35a4b9cd","fromSide":"left","toNode":"ec0d31b26ff53e05","toSide":"right"},
+		{"id":"2b6dbcddfcc6c190","fromNode":"42cecc3e35a4b9cd","fromSide":"bottom","toNode":"0895bce6479fe7a9","toSide":"top"}
+	]
 }

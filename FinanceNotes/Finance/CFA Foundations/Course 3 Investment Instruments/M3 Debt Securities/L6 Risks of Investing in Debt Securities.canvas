@@ -1,4 +1,11 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"d1ed7b27cf17ad46","type":"text","text":"## Debt Risks\n\n#### Credit Risk\n\nCredit risk (or default risk) is the risk of financial loss if a bond issuer fails to make full and timely payments of interest or principal. Also if you really need to sell the bond and market price has gone down due to perceived decrease creditworthiness then its a loss. Assessment of bonds done by credit rating agencies like Moodys, see diagram.\n\n#### Interest Rate Risk\n\nIf market interest rates increase bond prices will decrease and there is also opportunity cost as you could have higher rate.\n\n#### Inflation Risk\n\nFixed bonds are not inflation protected so they will erode the purchasing power of returns.\n\n#### Liquidity Risk\n\nRisk of being unable to sell a bond prior to maturity without a significant price concession.\n\n#### Call Risk\n\nRisk the issuer buys back the bond prior to maturity (only for callable bonds). Usually this is done due to falling interest rates, so bondholder might have to reinvest in lower interest rate bonds.\n\n\n","x":-160,"y":-200,"width":680,"height":860},
+		{"id":"33e5a28f88263f2f","type":"text","text":"#### Credit Ratings\n\nEvaluation of a bonds credit quality based on the issuers reputation etc. Assigned by independent agencies.\n\nJunk bonds (low rating offer higher yield but higher default risk)\n\n\n#### Credit Spreads\n\nDifference between a risky bonds yield to maturity and the yield on a sage government bond with same maturity.","x":853,"y":-230,"width":347,"height":390},
+		{"id":"3a053a01581bba3e","type":"file","file":"Attachments/Pasted image 20261228191540.png","x":853,"y":230,"width":361,"height":400}
+	],
+	"edges":[
+		{"id":"f482e54e997e503e","fromNode":"d1ed7b27cf17ad46","fromSide":"right","toNode":"33e5a28f88263f2f","toSide":"left"},
+		{"id":"713a5ee88bbe935d","fromNode":"33e5a28f88263f2f","fromSide":"bottom","toNode":"3a053a01581bba3e","toSide":"top"}
+	]
 }

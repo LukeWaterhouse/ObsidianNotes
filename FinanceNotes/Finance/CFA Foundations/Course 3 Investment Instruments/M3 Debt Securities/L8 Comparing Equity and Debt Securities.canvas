@@ -1,4 +1,6 @@
 {
-	"nodes":[],
+	"nodes":[
+		{"id":"8019e3b31700a216","x":-280,"y":-260,"width":540,"height":460,"type":"text","text":"## Comparing Equities and Debt\n\nSee [[L2 Seniority Ranking.canvas]] for details on debt having priority vs equity for cash flows. Debt is settled before Equity holder eligible for payout during liquidation.\n\n**Limited Liability Protection**: Shareholders in equity can't lose more than their initial capital contribution.\n#### Return Potential\n\n**Debt & Preferred Stock**: Return potential capped because periodic interest payments, preferred dividends and principal payments do not increase if the companies financial performance excels.\n\nLong term equity historically outpaces government bonds although its more volatile short term."}
+	],
 	"edges":[]
 }

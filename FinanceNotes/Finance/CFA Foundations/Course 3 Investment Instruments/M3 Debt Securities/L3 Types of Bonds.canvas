@@ -1,11 +1,19 @@
 {
 	"nodes":[
-		{"id":"17e64360a74e818f","type":"text","text":"## Fixed Rate Bonds\n\nA bond with a finite life ending on maturity date offering fixed coupon rate and a par value that does not change (payed at maturity).\n\n#### Risks\n\nIf interest rates increase issuer benefits as locked into lower interest costs and investor is disadvantaged as locked into lower payments and vice versa.\n\n\n\n","x":-180,"y":-200,"width":540,"height":320},
-		{"id":"20957768484d285f","x":520,"y":280,"width":480,"height":240,"type":"text","text":"## Floating Rate Bonds\n\nA bond with a finite life that offers a coupon rate that changes periodically "},
-		{"id":"99096f6bf8cda2a2","x":90,"y":340,"width":230,"height":60,"type":"text","text":"## Types of Bonds"}
+		{"id":"17e64360a74e818f","type":"text","text":"## Fixed Rate Bonds\n\nA bond with a finite life ending on maturity date offering fixed coupon rate and a par value that does not change (payed at maturity).\n#### Risks\n\nIf interest rates increase issuer benefits as locked into lower interest costs and investor is disadvantaged as locked into lower payments and vice versa.\n\n\n\n","x":-180,"y":-200,"width":540,"height":320},
+		{"id":"99096f6bf8cda2a2","type":"text","text":"## Types of Bonds","x":90,"y":340,"width":230,"height":60},
+		{"id":"20957768484d285f","type":"text","text":"## Floating Rate Bonds\n\nA bond with a finite life that offers a coupon rate that changes periodically over time.\n\n![[Pasted image 20261228172937.png]]\n\n**Reference Rate**: A benchmark market interest rate (e.g. risk free rate).\n\n**Spread**: A fixed percentage added to the reference rate that reflects the issuers creditworthiness and bond features at issuance. Remains constant.\n\nCoupon payments paid based on the reference rate set at start of each reset period (often quarterly).","x":520,"y":240,"width":640,"height":520},
+		{"id":"a0db862500e9dc5f","type":"file","file":"Attachments/Pasted image 20261228173247.png","x":697,"y":880,"width":927,"height":412},
+		{"id":"7b35ce0c5a0da6aa","type":"text","text":"## Inflation-Linked Bonds\n\nA specific type of bond containing a contractual provision that adjusts the bonds par value to reflect inflation (CPI [[Inflation.canvas]])\n\nExamples include Treasury inflation protected securities (TIPS).","x":-600,"y":400,"width":500,"height":260},
+		{"id":"4a5c8a41812d9f9c","type":"text","text":"## Zero Coupon Bonds\n\nBonds that do not pay periodic interest during life, single cash flow is the full par at maturity. So Issued at discount to par.\n\nOften used for short term debt intruments.","x":4,"y":760,"width":396,"height":240},
+		{"id":"1fc69c8aad909404","type":"file","file":"Attachments/Pasted image 20261228173830.png","x":-109,"y":1120,"width":622,"height":120}
 	],
 	"edges":[
 		{"id":"9eead771c72478b0","fromNode":"99096f6bf8cda2a2","fromSide":"top","toNode":"17e64360a74e818f","toSide":"bottom"},
-		{"id":"09fb43df3053db93","fromNode":"99096f6bf8cda2a2","fromSide":"right","toNode":"20957768484d285f","toSide":"left"}
+		{"id":"09fb43df3053db93","fromNode":"99096f6bf8cda2a2","fromSide":"right","toNode":"20957768484d285f","toSide":"left"},
+		{"id":"7e0c01b7ca729ccd","fromNode":"20957768484d285f","fromSide":"bottom","toNode":"a0db862500e9dc5f","toSide":"top"},
+		{"id":"d8fff09f2f6d3a3a","fromNode":"99096f6bf8cda2a2","fromSide":"bottom","toNode":"7b35ce0c5a0da6aa","toSide":"right"},
+		{"id":"ecf949ae5e6432a5","fromNode":"99096f6bf8cda2a2","fromSide":"bottom","toNode":"4a5c8a41812d9f9c","toSide":"top"},
+		{"id":"7a2cc71fc2eb19fc","fromNode":"4a5c8a41812d9f9c","fromSide":"bottom","toNode":"1fc69c8aad909404","toSide":"top"}
 	]
 }

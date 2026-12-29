@@ -1,4 +1,11 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"105db0d704a0595d","type":"text","text":"## Core Concept & Commodity Investments\n\nCommodities are physical products that include precious and base metals (gold, copper) energy products (cure oil) and agricultural products that are either consumed or used in the manufacturing of goods.","x":-640,"y":-480,"width":500,"height":240},
+		{"id":"c1ce5c34a3535be7","type":"text","text":"## Portfolio Role & Characteristics\n\n**Inflation Protection**: Commodity prices tend to increase during periods of inflation making commodities an effective hedge to provide inflation protection within an investment portfolio.\n\n**Diversification Benefits**: Commodities possess intrinsic value and display a relatively low correlation with traditional equity and debt securities, providing valuable portfolio diversification.\n\n**Storage & Transportation Challenges**: Direct physical ownership often entails significant storage and transportation costs.\n\n","x":-1080,"y":-920,"width":480,"height":380},
+		{"id":"b72752a03853e43b","type":"file","file":"Attachments/Pasted image 20261229143453.png","x":-749,"y":-160,"width":719,"height":400}
+	],
+	"edges":[
+		{"id":"2fde86358406519f","fromNode":"105db0d704a0595d","fromSide":"bottom","toNode":"b72752a03853e43b","toSide":"top"},
+		{"id":"3ac524264bdec92e","fromNode":"c1ce5c34a3535be7","fromSide":"bottom","toNode":"105db0d704a0595d","toSide":"left"}
+	]
 }

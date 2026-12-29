@@ -1,4 +1,6 @@
 {
-	"nodes":[],
+	"nodes":[
+		{"id":"9a613628f71a6f62","type":"text","text":"## Introduction to Derivatives Contracts\n\n**Contracts** (agreements to do something in the future) that **derive** their **value** from the **performance** of an **underlying** asset, event or outcome.\n\nHistorically things like farmers locking in a price to sell wheat in the future, no longer just about risk though, can be part of investment strategies.\n\n\n","x":-160,"y":-140,"width":580,"height":320}
+	],
 	"edges":[]
 }

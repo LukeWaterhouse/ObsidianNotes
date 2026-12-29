@@ -1,4 +1,15 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"09ef13b542a3e4ec","type":"text","text":"## Structure of Option Contracts\n\n**Contingent Claims & Unilateral Obligations**: Options are unilateral contracts and contingent claims in which the buyer acquires the right but not the obligation to trade an underlying asset at a pre-specified price.\n\n**Asymmetric Risk & Counterparty Risk**: Only the option seller (writer) has a legal obligation to fulfil the contract if the buyer chooses to exercise, exposing only the buyer to the counterparty risk.\n\n**Option Premium**: At contract initiation, the buyer pays an upfront option premium to the seller to compensate for taking this asymmetric risk: The premium represents the maximum possible profit for the option seller.\n\n**Non-Negative Buyer Payoff**: Because the buyer will simply allow an unfavourable option to expire unused, the buyers payoff from the option itself can never be negative.","x":-240,"y":-400,"width":600,"height":480},
+		{"id":"6337343072111e7d","type":"file","file":"Attachments/Pasted image 20261229112410.png","x":60,"y":320,"width":821,"height":360},
+		{"id":"6baa4b9e39f506f5","type":"file","file":"Attachments/Pasted image 20261229112759.png","x":-840,"y":320,"width":805,"height":417},
+		{"id":"f907c6e5741c9923","type":"text","text":"\n## Money-ness & Option Value Components\n\n\n![[Pasted image 20261229113047.png]]\n\n**Option Value Breakdown**: An options total value equals Intrinsic Value + Time Value,\n\n* **Intrinsic Value**: The immediate payoff if exercised today; positive for ITM options and zero for OTM options.\n* **Time Value**: The additional value reflecting the probability that the underlying price will move favourably prior to expiration.","x":560,"y":-600,"width":720,"height":560},
+		{"id":"51f8ab970307c578","type":"text","text":"## Warrants\n\n**Definition**: Warrants are equity like securities issued directly by a corporation that entitle the holder to purchase a pre-specified quantity of common stock at a set exercise price prior to expiration.\n\n**Corporate Purpose**: Companies issue warrants to raise capital or grant them to employees as compensation to  align employee interests with shareholders.","x":-840,"y":-400,"width":480,"height":280}
+	],
+	"edges":[
+		{"id":"660afee5ce217079","fromNode":"09ef13b542a3e4ec","fromSide":"bottom","toNode":"6337343072111e7d","toSide":"top"},
+		{"id":"6104e15a7706a30d","fromNode":"09ef13b542a3e4ec","fromSide":"bottom","toNode":"6baa4b9e39f506f5","toSide":"top"},
+		{"id":"00a5363c0c2596be","fromNode":"09ef13b542a3e4ec","fromSide":"right","toNode":"f907c6e5741c9923","toSide":"left"},
+		{"id":"006bbbff247dbb51","fromNode":"09ef13b542a3e4ec","fromSide":"left","toNode":"51f8ab970307c578","toSide":"right"}
+	]
 }

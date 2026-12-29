@@ -1,4 +1,11 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"2ebf8817a679716a","type":"text","text":"## Structure of Swap Contracts\n\n**Definition**: Swap contracts (swaps) are derivative agreements in which two parties exchange (swap) cash flows or financial instruments over multiple periods for mutual benefit, primarily to manage risk.\n\n**Bilateral Obligation**: Traditional swaps are forward commitments (bilateral contracts) where both parties carry mandatory legal commitments in the future.\n\n**Zero Initial Net Value**: At contract initiation, the net financial value of a swap contract to each party is zero. As market rates shift, any gain realised by one side equals the exact loss incurred by the counterparty.\n","x":-220,"y":-180,"width":620,"height":340},
+		{"id":"2f1f9a3d94104c86","type":"file","file":"Attachments/Pasted image 20261229120519.png","x":90,"y":440,"width":755,"height":373},
+		{"id":"12e879d622833caf","type":"text","text":"## Credit Default Swaps (CDS)\n\n**Unilateral & Contingent Structure**: Despite the name, a Credit Default Swap is not a true swap. Like options, a CDS is a unilateral contract and a contingent claims.\n\n#### Protection Buyer vs Protection Seller\n\n* **Protection Buyer**: Pays a periodic premium payment to the seller to insure against a loss of value in a single debt security (CDS) or index of debt securities (CDX) stemming from credit risk.\n* **Protection Seller**: Receives the premium and commits to compensate the buyer if a specified credit event (such as default occurs).","x":-640,"y":267,"width":580,"height":393}
+	],
+	"edges":[
+		{"id":"5d7399881ac67402","fromNode":"2ebf8817a679716a","fromSide":"bottom","toNode":"2f1f9a3d94104c86","toSide":"top"},
+		{"id":"6151db2fdef07c22","fromNode":"2ebf8817a679716a","fromSide":"bottom","toNode":"12e879d622833caf","toSide":"right"}
+	]
 }

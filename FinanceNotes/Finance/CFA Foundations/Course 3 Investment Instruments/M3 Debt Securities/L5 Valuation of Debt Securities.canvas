@@ -1,4 +1,14 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"50335a77e3a67515","type":"file","file":"Attachments/Pasted image 20261228184821.png","x":-200,"y":400,"width":400,"height":353},
+		{"id":"42fcea8891ffe395","type":"text","text":"## Discounted Cash Flow (DCF) Approach for Bonds\n\n\nValuing debt securities is generally more straightforward than valuing equity securities because bond shave finite lives and predictable cash flows. A bonds value equals the present value of all future expected cash flows (periodic coupon payments + final principal repayment) discounted at an appropriate rate.\n\nDiscount rate reflects market interest rates and the bonds riskiness.\n\n\n\n","x":-200,"y":-40,"width":520,"height":320},
+		{"id":"077cee9cdd37a9e7","type":"text","text":"## Bond Yield Measures\n\nBond investors evaluate expected returns using two primary yield metrics:\n\n#### Current Yield\n\n![[Pasted image 20261228185221.png]]\n\nEstimates the annualised return generated from coupon income alone.\n\n#### Yield to Maturity (YTM)\n\nAnnualised return from buying a bond at market price (%).\n\nThe single discount rate that equates the present value of a bonds promised cash flows to its current market price. [[L2 Present and Future Value.canvas]]\n\nBond prices and yields are inversely related, if you're paying more money to receive the same fixed future cash flows which reduces overall annualised return.","x":480,"y":-180,"width":700,"height":580},
+		{"id":"1aed0ac10afddb17","type":"file","file":"Attachments/Pasted image 20261228183628.png","x":320,"y":638,"width":400,"height":231},
+		{"id":"c5ef8de74641283b","type":"file","file":"Attachments/Pasted image 20261228190006.png","x":920,"y":739,"width":1129,"height":260}
+	],
+	"edges":[
+		{"id":"5c6fa9b3a55efb82","fromNode":"42fcea8891ffe395","fromSide":"bottom","toNode":"50335a77e3a67515","toSide":"top"},
+		{"id":"df87a03d31fe2e74","fromNode":"077cee9cdd37a9e7","fromSide":"bottom","toNode":"1aed0ac10afddb17","toSide":"right"},
+		{"id":"3ca5acd087d894f7","fromNode":"077cee9cdd37a9e7","fromSide":"right","toNode":"c5ef8de74641283b","toSide":"top"}
+	]
 }

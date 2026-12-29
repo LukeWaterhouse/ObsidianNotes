@@ -1,4 +1,15 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"e2dd41a902d7134b","type":"text","text":"## Embedded Provisions\n\nEmbedded provisions are rights written into a bond indenture that give the issuer or the bondholder the option to take specific action prior to maturity.\n\n","x":-180,"y":-140,"width":420,"height":220},
+		{"id":"f809465ba6f29d9a","type":"text","text":"## Callable Bonds\n\nAn embedded call provision is a right of the issuer to buy back the bond prior to maturity at pre-specified call price. Usually this is par price plus a declining premium closer to maturity.\n\nSo the bondholders face call risk (issuer may call if interest rates fall). Callable bonds often offer higher coupon rate to compensate for this.","x":-600,"y":-600,"width":520,"height":320},
+		{"id":"a337570b92b887b5","type":"text","text":"## Put able Bonds \n\nThe right of the bond holder to sell back the bond to issuer prior to maturity, may want this if interest rates rise. Coupon rate may be lower to compensate as issuer risks losing capital if they must buy back security with the capital they got.","x":240,"y":-600,"width":440,"height":240},
+		{"id":"4fb5d555b092ab94","x":240,"y":280,"width":440,"height":220,"type":"text","text":"## Convertible Bonds\n\nRight of the bondholder to exchange the bond for pre-specified number of common shares. If share prices rise may become more valuable than bond."},
+		{"id":"a969b7799dd2bd51","x":-520,"y":284,"width":600,"height":396,"type":"text","text":"## Asset-Backed Securities (ABS) & Securitisation\n\n**Securitisation**: The financial process of creating and issuing new debt securities backed by a pooled collection of underlying financial assets or loans.\n\n* Mortgage backed securities (most common)\n* credit card receivables\n* corporate bonds\n* bank loans\n* aircraft leases\n\nABS typically pay monthly payments to investors that contain both principal and repayment components."}
+	],
+	"edges":[
+		{"id":"2a0da2adb419423b","fromNode":"e2dd41a902d7134b","fromSide":"top","toNode":"f809465ba6f29d9a","toSide":"bottom"},
+		{"id":"16476ba074927262","fromNode":"e2dd41a902d7134b","fromSide":"top","toNode":"a337570b92b887b5","toSide":"bottom"},
+		{"id":"5fc9f0bf6ce23f0e","fromNode":"e2dd41a902d7134b","fromSide":"bottom","toNode":"4fb5d555b092ab94","toSide":"top"},
+		{"id":"374613808ad1bd92","fromNode":"e2dd41a902d7134b","fromSide":"bottom","toNode":"a969b7799dd2bd51","toSide":"top"}
+	]
 }

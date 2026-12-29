@@ -4,79 +4,27 @@
     "type": "split",
     "children": [
       {
-        "id": "637f63f7e578d208",
+        "id": "b26f6c126d789f8b",
         "type": "tabs",
         "children": [
           {
-            "id": "2a2c601fad7d19d9",
+            "id": "47c0b49df0393132",
             "type": "leaf",
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Finance/CFA Foundations/Course 4/Economics of international trade/International Trade Economics.canvas",
+                "file": "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation/L7 Performance Attribution.canvas",
                 "viewState": {
-                  "x": -728.829648434697,
-                  "y": -470.0982174509932,
-                  "zoom": -1.5753865257191648
+                  "x": 223.95375398080415,
+                  "y": 30.029530899176166,
+                  "zoom": -1.6369856761377564
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "International Trade Economics"
-            }
-          },
-          {
-            "id": "625ff50eb18ae632",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Finance/CFA Foundations/Course 3 Investment Instruments/M3 Debt Securities/L3 Types of Bonds.canvas",
-                "viewState": {
-                  "x": 35.509062175782404,
-                  "y": -14.699323670557789,
-                  "zoom": -1.12197290435139
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "L3 Types of Bonds"
-            }
-          },
-          {
-            "id": "d1c89f61b205cb1f",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Finance/CFA Foundations/Course 1/Module 2/L3 Financial Institutions.canvas",
-                "viewState": {
-                  "x": 680,
-                  "y": -475,
-                  "zoom": -0.5422726875749516
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "L3 Financial Institutions"
-            }
-          },
-          {
-            "id": "6d6e31c8f85893ab",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Finance/CFA Foundations/Course 5/Module 3/L2 Risk Management Process.canvas",
-                "viewState": {
-                  "x": -271.74753192478136,
-                  "y": 19.873329425770805,
-                  "zoom": -1.5663579840615067
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "L2 Risk Management Process"
+              "title": "L7 Performance Attribution"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -138,8 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 327.8482131958008,
-    "collapsed": true
+    "width": 240.15789794921875
   },
   "right": {
     "id": "469457552843cc63",
@@ -255,39 +202,39 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "625ff50eb18ae632",
+  "active": "a25ed605d3b9b299",
   "lastOpenFiles": [
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M3 Debt Securities/L2 Seniority Ranking.canvas",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M3 Debt Securities/L1 Introduction to Debt Securities.canvas",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M5 Alternative Investments/L1 Advantages and Limitations of Alternative Investments.canvas",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M3 Debt Securities/L3 Types of Bonds.canvas",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M5 Alternative Investments/L4 Commodity Investments.canvas",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M5 Alternative Investments/L3 Real Estate Investments.canvas",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M5 Alternative Investments/L2 Private Equity Investments.canvas",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M5 Alternative Investments",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivative Contracts/L4 Swaps and Credit Default Swaps (CDS).canvas",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivative Contracts/L3 Option Contracts.canvas",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivative Contracts/L2 Forwards and Futures Contracts.canvas",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivative Contracts/L1 Introduction to Derivatives.canvas",
-    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivative Contracts",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Micro Economics",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Macro Economics",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Economics of international trade",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Accounting",
-    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools",
-    "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation",
-    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Governance and Enterprise Risk",
-    "Finance/CFA Foundations/Course 5 Serving Client Needs/M2 Investment Management & Portfolio Construction",
-    "Attachments/Pasted image 20261228165621.png",
-    "Attachments/Pasted image 20261228165023.png",
-    "Attachments/Pasted image 20261228165010.png",
-    "Attachments/Pasted image 20261228164720.png",
-    "Attachments/Pasted image 20261228164128.png",
-    "Attachments/Pasted image 20261228163650.png",
-    "Attachments/Pasted image 20261228163633.png",
-    "Attachments/Pasted image 20261228152014.png",
-    "Attachments/Pasted image 20261228150646.png",
-    "Attachments/Pasted image 20261228142140.png",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation/L4 Measure of Risk.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation/L7 Performance Attribution.canvas",
+    "Finance/CFA Foundations/Course 4 Investment Inputs and Tools/Macro Economics/Inflation.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation/L1 The Performance Evaluation Process.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivatives/L2 Uses of Derivatives Contracts.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management/L2 The Risk Management Process.canvas",
+    "Finance/CFA Foundations/Course 3 Investment Instruments/M4 Derivatives/L6 Swap Contracts.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management/L7 Value at Risk.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management/L6 Investment Risk.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management/L5 Compliance Risk.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management/L4 Operational Risk.canvas",
+    "Attachments/Pasted image 20261229145114.png",
+    "Attachments/Pasted image 20261229143453.png",
+    "Attachments/Pasted image 20261229135444.png",
+    "Attachments/Pasted image 20261229131000.png",
+    "Attachments/Pasted image 20261229130946.png",
+    "Attachments/Pasted image 20261229130831.png",
+    "Attachments/Pasted image 20261229120519.png",
+    "Attachments/Pasted image 20261229113047.png",
+    "Attachments/Pasted image 20261229112759.png",
+    "Attachments/Pasted image 20261229112410.png",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M2 Investment Management",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M1 Investors and Their Needs",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M4 Investment Vehicles - Fund of Funds, Managed Accounts, and Hedge Funds",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M3 Investment Vehicles - Pooled Investments, Exchange-Traded Funds, and Security Market Indices",
+    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M2 Order Processing and Opportunities with Decentralised Finance",
+    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M5 Investment Professionalism and Regulations",
+    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M3 Introduction to Industry Services",
+    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M2 Structure of the Investment Industry",
+    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M1 Industry Overview and Structure",
     "Computing/Producer-consumer pattern.md",
     "Computing/Architecture/Untitled.md",
     "CFA Foundations/Course 4/Untitled.md",

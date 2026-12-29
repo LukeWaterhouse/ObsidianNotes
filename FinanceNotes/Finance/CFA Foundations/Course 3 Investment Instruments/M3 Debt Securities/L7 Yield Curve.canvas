@@ -1,4 +1,9 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"826e6b2988a9f2d1","type":"text","text":"## Yield Curve\n\nrepresents the term structure of interest rates which is the YTM for difference maturities. Often used for government bonds to determine discount rates.","x":-360,"y":-400,"width":400,"height":200},
+		{"id":"6d61c6145c2d71bd","x":80,"y":-200,"width":400,"height":176,"type":"file","file":"Attachments/Pasted image 20261228212644.png"}
+	],
+	"edges":[
+		{"id":"2e6db73c9e875b9b","fromNode":"826e6b2988a9f2d1","fromSide":"right","toNode":"6d61c6145c2d71bd","toSide":"top"}
+	]
 }

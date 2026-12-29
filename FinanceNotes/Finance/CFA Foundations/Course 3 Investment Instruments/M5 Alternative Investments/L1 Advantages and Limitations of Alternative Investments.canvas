@@ -1,4 +1,11 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"09e4ced57569eeca","x":-200,"y":-220,"width":560,"height":380,"type":"text","text":"## Core Definitions & Broad Categories\n\nAsset classes outside of traditional, publicly traded equity and debt securities.\n\n#### Three Major Categories\n\n**Private Equity**: Direct investments in private companies that are not listed on a public stock exchange.\n\n**Real Estate**: Direct or indirect investments in land and buildings.\n\n**Commodities**: Physical raw materials, including precious and base metals, energy products, agriculture etc."},
+		{"id":"50db5707fcec379a","x":480,"y":-490,"width":560,"height":470,"type":"text","text":"## Key Limitations\n\n**Lower Regulation & Transparency**: Alternatives operate with less regulatory oversight and reduced public financial disclosure compared to public equities and bonds\n\n**Illiquidity**: Most alternative assets are illiquid, making them difficult to convert to cash quickly without accepting a substantial price discount.\n\n**Valuation Challenges**: Because transactions occur infrequently and market pricing data is limited, valuing alternative assets relies appraisals (estimations based on specific underlying assumptions)."},
+		{"id":"144ea06bbb4fc811","x":-840,"y":-525,"width":520,"height":270,"type":"text","text":"## Primary Advantages\n\n**Return Enhancement**: Institutional investors use alternative investments to seek long-term risk adjusted returns.\n\n**Risk Reduction & Diversification**: Alternative investments typically display a low correlation with traditional equity and debt securities. Incorporating them into a portfolio provides diversification benefits, lowering overall portfolio risk. [[L8 Correlation.canvas]] [[L1 Risk and Portfolio Diversification.canvas]]\n\n"}
+	],
+	"edges":[
+		{"id":"eef96829cfa9cfb0","fromNode":"09e4ced57569eeca","fromSide":"left","toNode":"144ea06bbb4fc811","toSide":"right"},
+		{"id":"0d766fd067fdff9b","fromNode":"09e4ced57569eeca","fromSide":"right","toNode":"50db5707fcec379a","toSide":"left"}
+	]
 }
