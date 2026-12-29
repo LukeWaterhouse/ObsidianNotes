@@ -13,18 +13,36 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L2 The Role of Issuers.canvas",
+                "file": "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management/L5 Compliance Risk.canvas",
                 "viewState": {
-                  "x": 87.41484644879974,
-                  "y": -406.13464455384775,
-                  "zoom": -0.6461283369280525
+                  "x": -100,
+                  "y": -140,
+                  "zoom": -2.1149020948128023
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "L2 The Role of Issuers"
+              "title": "L5 Compliance Risk"
+            }
+          },
+          {
+            "id": "ef688e59685e1731",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation/L7 Performance Attribution.canvas",
+                "viewState": {
+                  "x": 484.7581371572121,
+                  "y": 343.73615638813027,
+                  "zoom": -1.465643989123731
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "L7 Performance Attribution"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -202,19 +220,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "47c0b49df0393132",
+  "active": "ef688e59685e1731",
   "lastOpenFiles": [
-    "Finance/CFA Foundations/Course 2 Types and Functioning of Markets/M1 Types of Security Markets and Trading Venues/L1 Primary and Secondary Security Markets.canvas",
-    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M5 Investment Professionalism and Regulations/L10 Ethical Decision-Making Framework.canvas",
-    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M5 Investment Professionalism and Regulations/L9 Benefits of Ethical Conduct and Consequences of Unethical Conduct.canvas",
-    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M5 Investment Professionalism and Regulations/L8 Ethics and Standards of Professional Conduct.canvas",
-    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M5 Investment Professionalism and Regulations/L7 Trust and Stakeholder Obligations.canvas",
-    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M5 Investment Professionalism and Regulations/L6 Ethics and the Investment Industry.canvas",
-    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M5 Investment Professionalism and Regulations/L5 Consequences of Compliance Failure.canvas",
-    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M5 Investment Professionalism and Regulations/L4 Types of Regulation.canvas",
-    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M5 Investment Professionalism and Regulations/L3 Objectives of Regulation.canvas",
-    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M5 Investment Professionalism and Regulations/L2 Financial Industry Regulation.canvas",
-    "Finance/CFA Foundations/Course 1 Industry Overview and Structure/M5 Investment Professionalism and Regulations/L1 Key Forces Driving the Investment Industry.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation/L6 Alpha.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation/L5 Measures of Relative Performance.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation/L4 Measure of Risk.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation/L3 Benchmarks.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation/L2 Measures of Return.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M4 Performance Evaluation/L1 The Performance Evaluation Process.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management/L7 Value at Risk.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management/L6 Investment Risk.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management/L5 Compliance Risk.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management/L4 Operational Risk.canvas",
+    "Finance/CFA Foundations/Course 5 Serving Client Needs/M3 Risk Management/L3 Risk Management Functions.canvas",
     "Attachments/Pasted image 20261229145114.png",
     "Attachments/Pasted image 20261229143453.png",
     "Attachments/Pasted image 20261229135444.png",

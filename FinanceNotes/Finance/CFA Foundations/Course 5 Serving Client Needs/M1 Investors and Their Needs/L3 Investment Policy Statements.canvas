@@ -1,4 +1,15 @@
 {
-	"nodes":[],
-	"edges":[]
+	"nodes":[
+		{"id":"ips0000000000001","type":"text","text":"## Investment Policy Statements\n\nAn **IPS** is a written document capturing a client's **needs**: their **objectives** and **constraints**. Used for both individual and institutional investors.","x":-300,"y":-120,"width":470,"height":230},
+		{"id":"ips0000000000004","type":"text","text":"## Institutional IPS\n\nMost institutions adopt a **comprehensive** IPS. On top of objectives and constraints it specifies:\n\n* Link of objectives to the institution's **mission**.\n* Relative importance of **capital preservation** vs **growth**.\n* **Permitted asset classes** and **target asset allocation**.\n* Whether **leverage** or **short positions** are allowed.\n* How **actively** it will trade and how **decisions** are made.\n* **Benchmarks** used to measure overall returns.","x":-300,"y":260,"width":600,"height":320},
+		{"id":"ips0000000000002","type":"text","text":"## Purpose\n\n* **Guide** for the investor and manager/adviser on what is **required** and **acceptable** in the portfolio.\n* Basis for **portfolio strategy** and **asset allocation** (types and amounts of assets).\n* Basis for deciding what counts as **success** (performance evaluation).\n* Writing it is a chance to **discuss goals** with the client.\n* Agreed by both sides and **reviewed annually**, or when the client's **circumstances change**.","x":-920,"y":-60,"width":480,"height":360},
+		{"id":"ips0000000000005","type":"text","text":"## Governance and Managers\n\n* May set the **role**, structure and authority of the **investment committee**.\n* Sets how **managers** are **appointed** and the criteria they are **reviewed** on.\n* Institutions often use **multiple managers** (e.g. one per asset class) to reduce the risk of a single manager performing badly and to gain **specialist expertise** and access.","x":-360,"y":-560,"width":580,"height":280},
+		{"id":"ips0000000000003","type":"text","text":"## Typical Structure\n\n### Objectives\n\n* **Return** requirement\n* **Risk** tolerance (ability and willingness)\n\n### Constraints\n\n* **Time horizon**\n* **Liquidity**\n* **Regulatory**\n* **Taxes**\n* **Unique circumstances**\n\nSee [[L2 Factors that Affect Investors' Needs.canvas]]","x":400,"y":-295,"width":440,"height":470}
+	],
+	"edges":[
+		{"id":"ipse000000000001","fromNode":"ips0000000000001","fromSide":"left","toNode":"ips0000000000002","toSide":"right"},
+		{"id":"ipse000000000002","fromNode":"ips0000000000001","fromSide":"right","toNode":"ips0000000000003","toSide":"left"},
+		{"id":"ipse000000000003","fromNode":"ips0000000000001","fromSide":"bottom","toNode":"ips0000000000004","toSide":"top"},
+		{"id":"ipse000000000004","fromNode":"ips0000000000001","fromSide":"top","toNode":"ips0000000000005","toSide":"bottom"}
+	]
 }
